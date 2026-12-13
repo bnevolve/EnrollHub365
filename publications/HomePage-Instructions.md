@@ -102,7 +102,7 @@ Design navigation and URLs so that additional sections can be added without reor
 | Home | `/` | High-level introduction and links to the main topics |
 | Product | `/product/` | Origin, stakeholder benefits, personas and request journey; split into topic pages as needed |
 | Architecture | `/architecture/` | Components, integrations, governance, prerequisites and verification |
-| Developer documentation | `/developers/` | Future entry point to setup, architecture and technical documentation, organized into topic pages |
+| Developer documentation | `/developers/` |  Entry point to setup, architecture and technical documentation, organized into topic pages |
 | Downloads | `/downloads/` | Future catalog of available, verified publications and other downloadable resources |
 | News | `/news/` | Future updates, announcements and release news, with individual dated articles |
 | Blogs     | /blogs/         | Using for adding blogs about the project                                                                               |
@@ -317,4 +317,4 @@ Wrap each card grid in `<div class="eh-cards"> <div class="eh-card">…</div> </
 - An Enroll Group is an app configuration context, not automatically an Entra group.
 - Windows 365 needs valid licensing and Microsoft-side policies; a licence alone does not create an AVD deployment.
 - ISP positioning is a conceptual benefit; do not name customers, prices or SLAs.
-- Contact details, demo URL, brand colour hex and any pricing must be **provided by the site owner** – leave clearly marked placeholders (`TODO:`) rather than inventing them.
+- Contact details, demo URL, brand colour hex and any pricing must be **provided by the site owner** – leave clearly marked placeholders (`TODO:`) rather than inventing them. For contact use a site form which for the first version will create a Mail to the owners of the Repo/
