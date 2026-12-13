@@ -10,4 +10,6 @@ The landing page is `index.md`; published navigation pages live in `_tabs`. Give
 
 `_includes/head.html` is based on Chirpy 7.6.0 and permits mobile zoom. Review it against the theme when upgrading Chirpy; its licence is in `_includes/CHIRPY-LICENSE`.
 
+The cloud, workflow and architecture illustrations in `assets/img/enrollhub365/` are reused from `publications/EnrollHub365Introduction.pptx`. They are conceptual, not depictions of a deployed environment.
+
 **TODO:** Obtain a repository-owner email address before adding the requested contact form. A static form may open a prefilled email in the visitor's email client, but cannot send email by itself. Do not enable a form or publish a contact address until it has been confirmed.

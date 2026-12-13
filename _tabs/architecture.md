@@ -10,6 +10,13 @@ permalink: /architecture/
 
 RequestorEnroll365 and AdminEnroll365 provide the request and administration experiences. Deploy365 runs as an Azure Function App and coordinates configured steps and integrations. Microsoft Graph is called by the Function App rather than individual users.
 
+<div class="eh-illustration" markdown="1">
+
+![Conceptual illustration of connected application interfaces and cloud automation](/assets/img/enrollhub365/architecture-illustration.jpg){: .normal .eh-presentation-visual }
+_Conceptual illustration from the stakeholder introduction; verify the architecture in the target tenant._
+
+</div>
+
 | Component | Role |
 | --- | --- |
 | RequestorEnroll365 | Submit and track requests. |

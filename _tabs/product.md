@@ -8,6 +8,13 @@ permalink: /product/
 
 EnrollHub365 coordinates enrollment and access lifecycle workflows for Windows 365 Cloud PCs and Azure Virtual Desktop. It brings a request experience for business teams together with configurable controls for ICT.
 
+<div class="eh-illustration" markdown="1">
+
+![Conceptual illustration of connected workflow steps](/assets/img/enrollhub365/workflow-illustration.jpg){: .normal .eh-presentation-visual }
+_Conceptual workflow illustration from the stakeholder introduction._
+
+</div>
+
 ## People and components
 
 | Who | Component | What they do |

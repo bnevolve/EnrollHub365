@@ -99,11 +99,16 @@ Potential savings and faster delivery depend on configuration; measure them in a
 
 <section class="eh-trust" markdown="1">
 
+<div class="eh-trust-copy" markdown="1">
+
 ## Built for your Microsoft environment
 
 The portals and Azure Functions engine work with Microsoft Entra ID, Microsoft Graph and Azure services. Role-based access, approvals, Key Vault and audit records support governance. Your organisation must perform its own security and operational review before production.
 
 [Explore architecture and safeguards]({{ '/architecture/' | relative_url }})
+
+</div>
+<div class="eh-architecture-art" aria-hidden="true"></div>
 
 </section>
 

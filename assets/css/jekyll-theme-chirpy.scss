@@ -36,7 +36,9 @@
   overflow: hidden;
   padding: clamp(1.5rem, 4vw, 3rem);
   border-radius: 1.25rem;
-  background: linear-gradient(135deg, #071f41 0%, #0b427d 65%, #0879bb 100%);
+  background:
+    linear-gradient(100deg, #061d3d 5%, rgb(6 29 61 / 95%) 45%, rgb(6 36 75 / 70%) 100%),
+    url("{{ '/assets/img/enrollhub365/cloud-network.jpg' | relative_url }}") center / cover no-repeat;
   box-shadow: 0 1.2rem 2.5rem rgb(8 45 84 / 20%);
   color: #fff;
 }
@@ -243,11 +245,39 @@
 }
 
 .eh-landing .eh-trust {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(10rem, .8fr);
+  align-items: center;
+  gap: 1.5rem;
   border-left: .35rem solid #0875be;
 }
 
+.eh-architecture-art {
+  min-height: 12rem;
+  border-radius: .75rem;
+  background: #071f41 url("{{ '/assets/img/enrollhub365/architecture-illustration.jpg' | relative_url }}") center / cover no-repeat;
+  box-shadow: 0 .6rem 1.5rem rgb(9 45 83 / 17%);
+}
+
+.eh-illustration a.img-link {
+  display: flex;
+  width: 100%;
+}
+
+.eh-presentation-visual {
+  display: block;
+  width: 100%;
+  height: clamp(9rem, 25vw, 17rem);
+  object-fit: cover;
+  object-position: center;
+  border: 1px solid #d5e4ef;
+  border-radius: 1rem;
+  background: #fff;
+}
+
 @media (max-width: 576px) {
-  .eh-landing .eh-hero {
+  .eh-landing .eh-hero,
+  .eh-landing .eh-trust {
     grid-template-columns: 1fr;
   }
 
