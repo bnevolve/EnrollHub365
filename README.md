@@ -1,3 +1,13 @@
 **EnrollHub365**  is a  is a cloud-native self-service enrollment management solution built entirely on the **Microsoft Azure** and **Microsoft 365** platform. It automates and governs the lifecycle of user access to **Windows 365 Cloud PCs**  or **Azure Virtual Desktops**— from initial enrollment requests through scheduled activation and controlled revocation — all in a structured, auditable, and secure manner.
 
 Designed for organizations that rely on Microsoft's modern workplace infrastructure, EnrollHub365 fits seamlessly within your existing **Microsoft Entra ID (Azure AD)**, **Microsoft Intune**, and **Azure** environment, requiring no third-party infrastructure.
+
+## Website maintenance
+
+The public site uses Jekyll and the Chirpy theme. Install Ruby and Bundler, then run `bundle install` and `bundle exec jekyll serve`. For a project site, set `url` and `baseurl` in `_config.yml` to the actual GitHub Pages origin and repository path before deployment; all site links use `relative_url`. No deployment is configured by this change.
+
+The landing page is `index.md`; published navigation pages live in `_tabs`. Give each tab a `description` for the search index. Add developer documentation, news or blog posts only when real content is ready, using stable descriptive paths and baseurl-aware links. Keep the landing page to at most 400 rendered words excluding navigation and footer.
+
+`_includes/head.html` is based on Chirpy 7.6.0 and permits mobile zoom. Review it against the theme when upgrading Chirpy; its licence is in `_includes/CHIRPY-LICENSE`.
+
+**TODO:** Obtain a repository-owner email address before adding the requested contact form. A static form may open a prefilled email in the visitor's email client, but cannot send email by itself. Do not enable a form or publish a contact address until it has been confirmed.

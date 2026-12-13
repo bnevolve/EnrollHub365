@@ -1,0 +1,106 @@
+---
+---
+
+@use 'abstracts/variables' with (
+  $theme: '{{ site.theme_mode }}'
+);
+
+@use 'main
+{%- if jekyll.environment == 'production' -%}
+  .bundle
+{%- endif -%}
+';
+
+.content h2 .anchor,
+.content h3 .anchor,
+.content h4 .anchor,
+.content h5 .anchor,
+.content h6 .anchor {
+  display: none;
+}
+
+.eh-landing {
+  color: #172f4a;
+}
+
+.eh-landing section {
+  margin: 3rem 0;
+}
+
+.eh-landing .eh-hero,
+.eh-landing .eh-next {
+  padding: clamp(1.5rem, 4vw, 3rem);
+  border: 1px solid #c8dff1;
+  border-radius: 1rem;
+  background: #edf7ff;
+}
+
+.eh-landing h2 {
+  color: #092d53;
+  border: 0;
+}
+
+.eh-hero > strong {
+  color: #145a91;
+}
+
+.eh-hero .eh-logo {
+  display: block;
+  width: min(100%, 20rem);
+  height: auto;
+  margin-bottom: 1.5rem;
+}
+
+.eh-button {
+  display: inline-block;
+  padding: .7rem 1rem;
+  border-radius: .4rem;
+  background: #07599b;
+  color: #fff !important;
+  font-weight: 600;
+}
+
+.eh-text-link {
+  display: inline-block;
+  margin: .75rem 1rem;
+}
+
+.eh-bridge,
+.eh-steps {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  padding: 1rem;
+  border: 1px solid #c8dff1;
+  border-radius: .75rem;
+  background: #f5faff;
+  font-weight: 600;
+}
+
+.eh-steps {
+  padding-left: 2.5rem;
+}
+
+.eh-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: 1rem;
+}
+
+.eh-cards p {
+  margin: 0;
+  padding: 1.1rem;
+  border: 1px solid #d5e4ef;
+  border-radius: .75rem;
+  background: #fff;
+  box-shadow: 0 .25rem .75rem rgb(9 45 83 / 6%);
+}
+
+@media (max-width: 576px) {
+  .eh-bridge,
+  .eh-steps {
+    justify-content: flex-start;
+  }
+}
