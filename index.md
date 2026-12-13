@@ -11,7 +11,7 @@ comments: false
 
 <section class="eh-hero" markdown="1">
 
-![EnrollHub365](/assets/img/enrollhub365/logo.png){: .eh-logo }
+<div class="eh-hero-copy" markdown="1">
 
 **Cloud workplaces, coordinated**
 
@@ -20,6 +20,18 @@ comments: false
 EnrollHub365 brings Windows 365 Cloud PC and Azure Virtual Desktop enrollment into a governed self-service process, built on Azure and Microsoft 365. Business teams can request access while ICT retains control of the rules.
 
 [Explore the product]({{ '/product/' | relative_url }}){: .eh-button } [Download the introduction]({{ '/publications/EnrollHub365Introduction.pdf' | relative_url }}){: .eh-text-link }
+
+</div>
+<div class="eh-hero-visual" aria-hidden="true">
+
+<div class="eh-orbit eh-orbit-outer"></div>
+<div class="eh-orbit eh-orbit-inner"></div>
+<div class="eh-hero-icon"></div>
+<span class="eh-satellite eh-satellite-user"><i class="fas fa-user-group"></i></span>
+<span class="eh-satellite eh-satellite-cloud"><i class="fas fa-cloud"></i></span>
+<span class="eh-satellite eh-satellite-gear"><i class="fas fa-gear"></i></span>
+
+</div>
 
 </section>
 
@@ -55,13 +67,29 @@ Steps can include scheduling, licence checks and notifications. A completed work
 
 <div class="eh-cards" markdown="1">
 
+<div class="eh-card" markdown="1">
+<i class="fas fa-user-group" aria-hidden="true"></i>
+
 **Business teams** can request, schedule and follow access without relying on email chains.
+</div>
+
+<div class="eh-card" markdown="1">
+<i class="fas fa-sliders" aria-hidden="true"></i>
 
 **ICT teams** can reuse workflows, manage approvals and monitor requests.
+</div>
+
+<div class="eh-card" markdown="1">
+<i class="fas fa-shield-halved" aria-hidden="true"></i>
 
 **Management and compliance** gain visibility through configured controls and an audit trail.
+</div>
+
+<div class="eh-card" markdown="1">
+<i class="fas fa-building" aria-hidden="true"></i>
 
 **Service providers** can explore repeatable customer-specific processes deployed per customer subscription.
+</div>
 
 </div>
 
@@ -69,7 +97,7 @@ Potential savings and faster delivery depend on configuration; measure them in a
 
 </section>
 
-<section markdown="1">
+<section class="eh-trust" markdown="1">
 
 ## Built for your Microsoft environment
 
