@@ -14,4 +14,4 @@ The cloud, workflow and architecture illustrations in `assets/img/enrollhub365/`
 
 The administrator infographic is cropped from `Marketing/Designer (25).png` to remove its unconfirmed contact line. It is an illustrative marketing overview, not an implementation diagram.
 
-**TODO:** Obtain a repository-owner email address before adding the requested contact form. A static form may open a prefilled email in the visitor's email client, but cannot send email by itself. Do not enable a form or publish a contact address until it has been confirmed.
+**TODO:** Obtain and verify a repository-owner email address. The request form currently opens an unaddressed draft in the visitor's email client; the visitor must add a recipient and send it. GitHub Pages does not deliver or store the form submission. Do not add a recipient until it has been confirmed.
