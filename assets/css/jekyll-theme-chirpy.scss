@@ -275,7 +275,37 @@
   background: #fff;
 }
 
+.eh-diagram-frame {
+  overflow-x: auto;
+  padding: .25rem;
+  border: 1px solid #c8dff1;
+  border-radius: 1rem;
+  background: #f3f9ff;
+}
+
+.eh-diagram-frame p {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+}
+
+.eh-diagram-frame a.img-link {
+  display: block;
+  width: 100%;
+}
+
+.eh-diagram-frame .eh-architecture-diagram {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: auto;
+}
+
 @media (max-width: 576px) {
+  .eh-diagram-frame p {
+    width: 800px;
+  }
+
   .eh-landing .eh-hero,
   .eh-landing .eh-trust {
     grid-template-columns: 1fr;

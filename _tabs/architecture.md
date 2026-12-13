@@ -10,12 +10,26 @@ permalink: /architecture/
 
 RequestorEnroll365 and AdminEnroll365 provide the request and administration experiences. Deploy365 runs as an Azure Function App and coordinates configured steps and integrations. Microsoft Graph is called by the Function App rather than individual users.
 
-<div class="eh-illustration" markdown="1">
+### Architecture overview
 
-![Conceptual illustration of connected application interfaces and cloud automation](/assets/img/enrollhub365/architecture-illustration.jpg){: .normal .eh-presentation-visual }
-_Conceptual illustration from the stakeholder introduction; verify the architecture in the target tenant._
+The overview uses the project presentation's cloud illustration as a visual base. It is conceptual; validate the configuration and access in your target tenant. On smaller screens, scroll horizontally or open the full-size diagram.
+
+[Open the full-size architecture diagram]({{ '/assets/img/enrollhub365/architecture-overview.svg' | relative_url }})
+
+<div class="eh-diagram-frame" role="region" aria-label="Architecture overview; scroll horizontally to explore" tabindex="0" markdown="1">
+
+![Conceptual architecture overview; all components and connections are described in the text immediately below.](/assets/img/enrollhub365/architecture-overview.png){: .normal .eh-architecture-diagram }
 
 </div>
+
+**Connections in the overview**
+
+- HR and managers use **RequestorEnroll365**; ICT administrators use **AdminEnroll365**.
+- Microsoft Entra ID authenticates both portals, using SSO, MFA and role-based access as configured.
+- Both portals connect to **Deploy365**, the Azure Function App. Approvers connect to it through one-time approval links.
+- **Azure Key Vault** supplies secrets to Deploy365.
+- Deploy365 connects to **Azure storage** for requests, settings and audit records; **Microsoft Graph** for Entra ID, Intune and licences; and configured **Azure resources and integrations**, including Windows 365, Azure Virtual Desktop, ARM, Logic Apps and pipelines.
+- Deploy365 sends **in-app and email notifications**. Email requires Azure Communication Services to be configured.
 
 | Component | Role |
 | --- | --- |
