@@ -30,8 +30,8 @@ Repository root: `EnrollHub365` (paths below are relative to it).
 | Logo | `Logos/EnrollHub365.png` (alt: `Logos/Designer (26).png`, `(27).png`) | Site avatar/header, hero |
 | Marketing images | `Marketing/Designer (15).png`, `(18)`, `(22)`, `(24)`, `(25)` | Hero / section banners (review each, pick best fit) |
 | Intro video | `Marketing/Videos/EnrollHub365Introduction.mp4` | Embedded product walkthrough (see 6.9) |
-| Requestor screenshots | `pageimages/requestor/*.png' | Persona: Requestor |
-| Admin screenshots | `pageimages/Admin/*.png` | Persona: Administrator |
+| Requestor screenshots | `pageimages/requestor/*.jpg' | Persona: Requestor |
+| Admin screenshots | `pageimages/Admin/*.JPG` | Persona: Administrator |
 | Decks | `publications/EnrollHub365Introduction.pptx` / `.pdf`, `publications/EnrollHub365IntroAdmins.pptx`, root `EnrollHub365_Introduction.pdf`, `EnrollHub365_solution_Intro.pdf` | Download links |
 | README | `README.md` | Product definition |
 
@@ -105,6 +105,7 @@ Design navigation and URLs so that additional sections can be added without reor
 | Developer documentation | `/developers/` | Future entry point to setup, architecture and technical documentation, organized into topic pages |
 | Downloads | `/downloads/` | Future catalog of available, verified publications and other downloadable resources |
 | News | `/news/` | Future updates, announcements and release news, with individual dated articles |
+| Blogs     | /blogs/         | Using for adding blogs about the project                                                                               |
 
 Use stable, descriptive permalinks, hierarchical topic pages and normal Jekyll/Chirpy navigation rather than hard-coding every future page into the home page. Where supported by the installed Chirpy version, use its `_tabs` convention for top-level navigation and `_posts` for dated news; verify theme behavior and route collisions in the actual site. Keep developer documentation and downloads as maintainable Markdown pages, with collections only if the site needs them. Use baseurl-aware internal links.
 
