@@ -65,10 +65,11 @@
   font-weight: 700;
 }
 
-.eh-landing .eh-hero h2 {
+.eh-landing .eh-hero h1 {
   margin-top: 1rem;
   color: #fff;
   font-size: clamp(1.8rem, 3.2vw, 2.6rem);
+  font-weight: 700;
   line-height: 1.15;
 }
 
@@ -202,17 +203,19 @@
 
 .eh-cards {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
-  gap: 1rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(.5rem, 2vw, 1rem);
 }
 
 .eh-card {
+  min-width: 0;
   margin: 0;
-  padding: 1.3rem;
+  padding: clamp(.75rem, 3vw, 1.3rem);
   border: 1px solid #d5e4ef;
   border-radius: 1rem;
   background: #fff;
   box-shadow: 0 .5rem 1.5rem rgb(9 45 83 / 7%);
+  overflow-wrap: anywhere;
 }
 
 .eh-card > i {
@@ -273,6 +276,142 @@
   border: 1px solid #d5e4ef;
   border-radius: 1rem;
   background: #fff;
+}
+
+.eh-workflow-visual {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.eh-guide-intro,
+.eh-guide-step {
+  margin: 1.5rem 0;
+  padding: clamp(1.15rem, 3vw, 2rem);
+  border: 1px solid #d5e4ef;
+  border-radius: 1rem;
+  background: #f8fbff;
+}
+
+.eh-guide-intro {
+  border-left: .35rem solid #0875be;
+  background: #eaf5fd;
+}
+
+.eh-guide-step h3 {
+  margin-top: 0;
+}
+
+.eh-guide-image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #d5e4ef;
+  border-radius: .65rem;
+}
+
+.eh-workflow-switch {
+  min-width: 0;
+  margin: 1.5rem 0 0;
+}
+
+.eh-workflow-switch legend {
+  margin-bottom: .5rem;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.eh-workflow-switch input {
+  float: left;
+  margin: .35rem .5rem 0 0;
+}
+
+.eh-workflow-switch label {
+  display: block;
+  margin: 0 0 .5rem;
+  cursor: pointer;
+}
+
+.eh-workflow-switch input:focus-visible {
+  outline: 3px solid #0875be;
+  outline-offset: 3px;
+}
+
+.eh-workflow-switch .shimmer::before {
+  content: none;
+}
+
+#workflow-overview:checked ~ .eh-workflow-views .eh-workflow-blocks,
+#workflow-blocks:checked ~ .eh-workflow-views .eh-workflow-overview {
+  display: none;
+}
+
+.eh-requestor-switch,
+.eh-enroll-sequence {
+  position: relative;
+}
+
+.eh-requestor-target,
+.eh-enroll-target {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+}
+
+.eh-requestor-form,
+#requestor-form-view:target ~ .eh-requestor-cards {
+  display: none;
+}
+
+#requestor-form-view:target ~ .eh-requestor-form {
+  display: block;
+}
+
+.eh-enroll-environment,
+.eh-enroll-admins,
+#enroll-environment-view:target ~ .eh-enroll-select,
+#enroll-admins-view:target ~ .eh-enroll-select {
+  display: none;
+}
+
+#enroll-environment-view:target ~ .eh-enroll-environment,
+#enroll-admins-view:target ~ .eh-enroll-admins {
+  display: block;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .eh-requestor-cards,
+  #requestor-form-view:target ~ .eh-requestor-form,
+  .eh-enroll-select,
+  #enroll-environment-view:target ~ .eh-enroll-environment,
+  #enroll-admins-view:target ~ .eh-enroll-admins {
+    animation: eh-requestor-reveal .25s ease-out;
+  }
+
+  @keyframes eh-requestor-reveal {
+    from { opacity: .8; }
+    to { opacity: 1; }
+  }
+}
+
+.eh-requestor-switch a:focus-visible,
+.eh-enroll-sequence a:focus-visible {
+  outline: 3px solid #0875be;
+  outline-offset: 3px;
+}
+
+.eh-requestor-switch .shimmer::before,
+.eh-enroll-sequence .shimmer::before {
+  content: none;
+}
+
+.eh-requestor-switch .eh-requestor-caption,
+.eh-enroll-sequence .eh-enroll-caption {
+  margin-top: .75rem;
+  font-size: .9rem;
+  color: #53677a;
 }
 
 .eh-diagram-frame {

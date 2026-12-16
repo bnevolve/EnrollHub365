@@ -1,6 +1,6 @@
 ---
 layout: page
-title: EnrollHub365
+hide_title: true
 description: Governed self-service enrollment for Windows 365 Cloud PCs and Azure Virtual Desktop.
 permalink: /
 toc: false
@@ -15,11 +15,11 @@ comments: false
 
 **Cloud workplaces, coordinated**
 
-## Give people the workplace they need
+# Give people the workplace they need
 
 EnrollHub365 brings Windows 365 Cloud PC and Azure Virtual Desktop enrollment into a governed self-service process, built on Azure and Microsoft 365. Business teams can request access while ICT retains control of the rules.
 
-[Explore the product]({{ '/product/' | relative_url }}){: .eh-button } [Download the introduction]({{ '/publications/EnrollHub365Introduction.pdf' | relative_url }}){: .eh-text-link }
+[Explore the project]({{ '/Project/' | relative_url }}){: .eh-button } [Download the introduction]({{ '/publications/EnrollHub365Introduction.pdf' | relative_url }}){: .eh-text-link }
 
 </div>
 <div class="eh-hero-visual" aria-hidden="true">
@@ -57,7 +57,7 @@ HR and managers use **RequestorEnroll365** to submit and track requests. ICT use
 <li>Request</li><li>Resolve</li><li>Run</li><li>Monitor</li><li>Verify</li>
 </ol>
 
-Steps can include scheduling, licence checks and notifications. A completed workflow does not itself prove a Cloud PC or desktop is ready: verify the outcome in the target service. [See how it works]({{ '/product/' | relative_url }}).
+Steps can include scheduling, licence checks and notifications. A completed workflow does not itself prove a Cloud PC or desktop is ready: verify the outcome in the target service. [See how it works]({{ '/Project/' | relative_url }}).
 
 </section>
 
@@ -118,7 +118,7 @@ The portals and Azure Functions engine work with Microsoft Entra ID, Microsoft G
 
 Choose a low-risk scenario, name its owners and test success and failure paths. Confirm licences and actual workplace readiness in Microsoft services.
 
-[Product details]({{ '/product/' | relative_url }}) · [Downloads]({{ '/downloads/' | relative_url }})
+[Project details]({{ '/Project/' | relative_url }}) · [Downloads]({{ '/downloads/' | relative_url }})
 
 </section>
 

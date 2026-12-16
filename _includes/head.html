@@ -64,7 +64,9 @@
           {{- page.title -}}
         {%- endif -%}
       {%- endcapture -%}
-      {{- title | append: ' | ' -}}
+      {%- unless title == empty -%}
+        {{- title | append: ' | ' -}}
+      {%- endunless -%}
     {%- endunless -%}
     {{- site.title -}}
   </title>
