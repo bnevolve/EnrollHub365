@@ -4,9 +4,51 @@ Designed for organizations that rely on Microsoft's modern workplace infrastruct
 
 ## Website maintenance
 
-The public site uses Jekyll and the Chirpy theme. Install Ruby and Bundler, then run `bundle install` and `bundle exec jekyll serve`. For a project site, set `url` and `baseurl` in `_config.yml` to the actual GitHub Pages origin and repository path before deployment; all site links use `relative_url`. No deployment is configured by this change.
+The public site uses Jekyll and the Chirpy theme. Install Ruby and Bundler, then run `bundle install` and `bundle exec jekyll serve`. Site links use `relative_url`; the GitHub Pages workflow obtains the deployed origin and base path from the Pages configuration. The workflow at `.github/workflows/pages.yml` builds and deploys `main`, but GitHub Pages remains disabled until a repository owner enables its Actions source in Settings.
 
 The landing page is `index.md`; published navigation pages live in `_tabs`. Give each tab a `description` for the search index. Add developer documentation, news or blog posts only when real content is ready, using stable descriptive paths and baseurl-aware links. Keep the landing page to at most 400 rendered words excluding navigation and footer.
+
+### API reference publishing
+
+**Only the user-approved sanitized version may be published.** The supplied reference contains unverified security-sensitive material. Never add the raw reference to this repository, a public pull request, or a public preview. A public pull request and its history are public disclosures, even if it is never merged.
+
+Maintain one authoritative API Markdown reference in the Deploy365 code repository and update it alongside endpoint changes. Obtain access to that repository through its owner using an appropriately scoped account; do not put credentials in the site, scripts or documentation. If access is unavailable, obtain an authorized local copy from a maintainer instead. Record the source commit or approved version and verify endpoint contracts, examples, links and security guidance with the responsible maintainers.
+
+For **local review**, generate a Jekyll page outside this repository from the selected source. The generator removes security-specific authorization details and the source's original security findings, replaces them with a general review notice, and derives an endpoint index and detail entries from the endpoint tables. It does not preserve the source verbatim, fetch files, or publish content; it refuses to overwrite an existing output:
+
+```powershell
+bundle exec ruby scripts/generate-api-reference.rb --source "C:\secure-review\API-Reference.md" --output "C:\secure-review\api-reference-review.md"
+```
+
+Use an existing, access-controlled local directory for the output; the paths above are examples. Review the exact generated file, its source SHA-256, source revision, and the original side by side. Confirm that no security implementation detail or private data remains and that all index links resolve. Keep the file and any rendered preview local and access-controlled. Do not copy unapproved output into this website repository.
+
+To build a local review site without adding the reference to this repository, use a **new** destination outside the repository:
+
+```powershell
+bundle exec ruby scripts/build-api-review.rb --page "C:\secure-review\api-reference-review.md" --destination "C:\secure-review\site" --baseurl /EnrollHub365
+```
+
+The destination contains the full sensitive reference, including its generated index and endpoint details. Restrict its file permissions and do not expose it on a network or use a public preview service. If a browser is used, prevent it from contacting external asset hosts while viewing the review. Delete the specific review artifacts when no longer needed, according to your organization's handling policy.
+
+After explicit security and content approval, copy the approved generated page into a website branch as `developers/api.md` and add a baseurl-aware link to `/developers/api/` from `_tabs/developers.md`. Open a pull request and review its exact public diff and generated site, including the original caveats and any sensitive details. Rebuild with both the actual project `baseurl` and an empty base URL; check the table of contents, endpoint links, image links and navigation. If anything changes, regenerate from the single source and obtain renewed approval for the changed content before publication. Do not merge until the required reviewers approve.
+
+For example, after approval, the generator and project and root builds can be checked locally with:
+
+```powershell
+bundle exec ruby test/api_reference_generator_test.rb
+bundle exec jekyll build --baseurl /EnrollHub365 --destination "$env:TEMP\enrollhub365-project"
+bundle exec jekyll build --baseurl= --destination "$env:TEMP\enrollhub365-root"
+```
+
+### Enable GitHub Pages deployment
+
+The `bnevolve/EnrollHub365` repository currently has no Pages site configured. A repository owner should:
+
+1. Review and merge the site and `.github/workflows/pages.yml` changes into `main`.
+2. Open **Repository Settings → Pages → Build and deployment**, then set **Source** to **GitHub Actions**. Do not select **Deploy from a branch**; the workflow uploads the Jekyll build as a Pages artifact.
+3. Check **Actions → Deploy Jekyll site to GitHub Pages**. On a successful run, use the site URL shown in the workflow summary and in **Settings → Pages**.
+
+The workflow builds only on pushes to `main`. It uses the Pages action outputs for the actual site origin and base path, so the project-site path is not hard-coded in Jekyll configuration. Configure any required branch protection and `github-pages` environment reviewers before enabling deployment. The workflow file alone does not enable Pages or publish the site. See [GitHub Pages publishing guidance](https://docs.github.com/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
 
 The Project page uses `/Project/`; `product-redirect.html` keeps existing `/product/` links working with a client-side redirect on the static site.
 
