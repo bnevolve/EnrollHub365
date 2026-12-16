@@ -54,6 +54,8 @@ exclude:
   - Gemfile.lock
   - vendor
   - README.md
+  - scripts
+  - test
   - publications/HomePage-Instructions.md
   - publications/CiopilotInstructions
   - publications/EnrollHub365Introduction.pptx
