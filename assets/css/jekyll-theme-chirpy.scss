@@ -1,0 +1,498 @@
+---
+---
+
+@use 'abstracts/variables' with (
+  $theme: '{{ site.theme_mode }}'
+);
+
+@use 'main
+{%- if jekyll.environment == 'production' -%}
+  .bundle
+{%- endif -%}
+';
+
+.content h2 .anchor,
+.content h3 .anchor,
+.content h4 .anchor,
+.content h5 .anchor,
+.content h6 .anchor {
+  display: none;
+}
+
+.eh-landing {
+  color: #172f4a;
+}
+
+.eh-landing section {
+  margin: 3.5rem 0;
+}
+
+.eh-landing .eh-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(12rem, .8fr);
+  align-items: center;
+  gap: 1.5rem;
+  overflow: hidden;
+  padding: clamp(1.5rem, 4vw, 3rem);
+  border-radius: 1.25rem;
+  background:
+    linear-gradient(100deg, #061d3d 5%, rgb(6 29 61 / 95%) 45%, rgb(6 36 75 / 70%) 100%),
+    url("{{ '/assets/img/enrollhub365/cloud-network.jpg' | relative_url }}") center / cover no-repeat;
+  box-shadow: 0 1.2rem 2.5rem rgb(8 45 84 / 20%);
+  color: #fff;
+}
+
+.eh-hero-copy {
+  position: relative;
+  z-index: 1;
+}
+
+.eh-hero-copy > p:first-child {
+  display: inline-block;
+  padding: .35rem .7rem;
+  border: 1px solid rgb(255 255 255 / 35%);
+  border-radius: 2rem;
+  background: rgb(255 255 255 / 10%);
+  color: #fff;
+  font-size: .82rem;
+  letter-spacing: .03em;
+}
+
+.eh-landing h2 {
+  color: #092d53;
+  border: 0;
+  font-weight: 700;
+}
+
+.eh-landing .eh-hero h1 {
+  margin-top: 1rem;
+  color: #fff;
+  font-size: clamp(1.8rem, 3.2vw, 2.6rem);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.eh-hero-copy p {
+  line-height: 1.7;
+}
+
+.eh-hero-visual {
+  position: relative;
+  display: grid;
+  width: min(100%, 16rem);
+  aspect-ratio: 1;
+  place-items: center;
+  justify-self: center;
+}
+
+.eh-orbit {
+  position: absolute;
+  border: 1px solid rgb(255 255 255 / 28%);
+  border-radius: 50%;
+}
+
+.eh-orbit-outer { inset: 3%; }
+.eh-orbit-inner { inset: 16%; }
+
+.eh-hero-visual .eh-hero-icon {
+  z-index: 1;
+  width: 52%;
+  aspect-ratio: 1;
+  border: 5px solid rgb(255 255 255 / 25%);
+  border-radius: 50%;
+  background: url("{{ '/assets/img/enrollhub365/icon.png' | relative_url }}") center / cover no-repeat;
+  box-shadow: 0 .75rem 2rem rgb(0 16 44 / 30%);
+}
+
+.eh-satellite {
+  position: absolute;
+  z-index: 2;
+  display: grid;
+  width: 2.8rem;
+  aspect-ratio: 1;
+  place-items: center;
+  border: 1px solid rgb(255 255 255 / 50%);
+  border-radius: .9rem;
+  background: #fff;
+  color: #07599b;
+  box-shadow: 0 .4rem 1rem rgb(0 16 44 / 25%);
+}
+
+.eh-satellite-user { top: 10%; left: 8%; }
+.eh-satellite-cloud { top: 24%; right: 0; }
+.eh-satellite-gear { bottom: 8%; left: 28%; }
+
+.eh-button {
+  display: inline-block;
+  padding: .75rem 1rem;
+  border-radius: .55rem;
+  background: #fff;
+  color: #073a6a !important;
+  font-weight: 700;
+}
+
+.eh-hero .eh-text-link {
+  display: inline-block;
+  margin: .75rem .5rem;
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.eh-bridge {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: .75rem;
+  padding: 1.25rem;
+  border: 1px solid #d5e7f6;
+  border-radius: 1rem;
+  background: linear-gradient(100deg, #f3f9ff, #e6f4ff);
+  font-weight: 600;
+}
+
+.eh-bridge span:nth-child(odd) {
+  padding: .7rem 1rem;
+  border-radius: .6rem;
+  background: #fff;
+  box-shadow: 0 .2rem .7rem rgb(9 45 83 / 8%);
+}
+
+.eh-bridge span:nth-child(3) {
+  background: #07599b;
+  color: #fff;
+}
+
+.eh-steps {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: .5rem;
+  padding: 0;
+  list-style: none;
+  counter-reset: eh-step;
+}
+
+.eh-steps li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: .6rem;
+  margin: 0;
+  padding: 1rem .25rem;
+  border: 1px solid #d8e8f5;
+  border-radius: .8rem;
+  background: #f6faff;
+  font-weight: 700;
+  text-align: center;
+  counter-increment: eh-step;
+}
+
+.eh-steps li::before {
+  display: grid;
+  width: 2.25rem;
+  height: 2.25rem;
+  place-items: center;
+  border-radius: 50%;
+  background: #07599b;
+  color: #fff;
+  content: counter(eh-step, decimal-leading-zero);
+  font-size: .8rem;
+}
+
+.eh-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(.5rem, 2vw, 1rem);
+}
+
+.eh-card {
+  min-width: 0;
+  margin: 0;
+  padding: clamp(.75rem, 3vw, 1.3rem);
+  border: 1px solid #d5e4ef;
+  border-radius: 1rem;
+  background: #fff;
+  box-shadow: 0 .5rem 1.5rem rgb(9 45 83 / 7%);
+  overflow-wrap: anywhere;
+}
+
+.eh-card > i {
+  display: grid;
+  width: 2.7rem;
+  height: 2.7rem;
+  place-items: center;
+  margin-bottom: 1rem;
+  border-radius: .8rem;
+  background: #e8f4ff;
+  color: #07599b;
+}
+
+.eh-card p {
+  margin: 0;
+}
+
+.eh-card strong {
+  display: block;
+  margin-bottom: .35rem;
+  color: #092d53;
+}
+
+.eh-landing .eh-trust,
+.eh-landing .eh-next {
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+  border: 1px solid #c8dff1;
+  border-radius: 1rem;
+  background: linear-gradient(120deg, #f2f9ff, #e5f4fb);
+}
+
+.eh-landing .eh-trust {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(10rem, .8fr);
+  align-items: center;
+  gap: 1.5rem;
+  border-left: .35rem solid #0875be;
+}
+
+.eh-architecture-art {
+  min-height: 12rem;
+  border-radius: .75rem;
+  background: #071f41 url("{{ '/assets/img/enrollhub365/architecture-illustration.jpg' | relative_url }}") center / cover no-repeat;
+  box-shadow: 0 .6rem 1.5rem rgb(9 45 83 / 17%);
+}
+
+.eh-illustration a.img-link {
+  display: flex;
+  width: 100%;
+}
+
+.eh-presentation-visual {
+  display: block;
+  width: 100%;
+  height: clamp(9rem, 25vw, 17rem);
+  object-fit: cover;
+  object-position: center;
+  border: 1px solid #d5e4ef;
+  border-radius: 1rem;
+  background: #fff;
+}
+
+.eh-workflow-visual {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.eh-guide-intro,
+.eh-guide-step {
+  margin: 1.5rem 0;
+  padding: clamp(1.15rem, 3vw, 2rem);
+  border: 1px solid #d5e4ef;
+  border-radius: 1rem;
+  background: #f8fbff;
+}
+
+.eh-guide-intro {
+  border-left: .35rem solid #0875be;
+  background: #eaf5fd;
+}
+
+.eh-guide-step h3 {
+  margin-top: 0;
+}
+
+.eh-guide-image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #d5e4ef;
+  border-radius: .65rem;
+}
+
+.eh-workflow-switch {
+  min-width: 0;
+  margin: 1.5rem 0 0;
+}
+
+.eh-workflow-switch legend {
+  margin-bottom: .5rem;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.eh-workflow-switch input {
+  float: left;
+  margin: .35rem .5rem 0 0;
+}
+
+.eh-workflow-switch label {
+  display: block;
+  margin: 0 0 .5rem;
+  cursor: pointer;
+}
+
+.eh-workflow-switch input:focus-visible {
+  outline: 3px solid #0875be;
+  outline-offset: 3px;
+}
+
+.eh-workflow-switch .shimmer::before {
+  content: none;
+}
+
+#workflow-overview:checked ~ .eh-workflow-views .eh-workflow-blocks,
+#workflow-blocks:checked ~ .eh-workflow-views .eh-workflow-overview {
+  display: none;
+}
+
+.eh-requestor-switch,
+.eh-enroll-sequence {
+  position: relative;
+}
+
+.eh-requestor-target,
+.eh-enroll-target {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+}
+
+.eh-requestor-form,
+#requestor-form-view:target ~ .eh-requestor-cards {
+  display: none;
+}
+
+#requestor-form-view:target ~ .eh-requestor-form {
+  display: block;
+}
+
+.eh-enroll-environment,
+.eh-enroll-admins,
+#enroll-environment-view:target ~ .eh-enroll-select,
+#enroll-admins-view:target ~ .eh-enroll-select {
+  display: none;
+}
+
+#enroll-environment-view:target ~ .eh-enroll-environment,
+#enroll-admins-view:target ~ .eh-enroll-admins {
+  display: block;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .eh-requestor-cards,
+  #requestor-form-view:target ~ .eh-requestor-form,
+  .eh-enroll-select,
+  #enroll-environment-view:target ~ .eh-enroll-environment,
+  #enroll-admins-view:target ~ .eh-enroll-admins {
+    animation: eh-requestor-reveal .25s ease-out;
+  }
+
+  @keyframes eh-requestor-reveal {
+    from { opacity: .8; }
+    to { opacity: 1; }
+  }
+}
+
+.eh-requestor-switch a:focus-visible,
+.eh-enroll-sequence a:focus-visible {
+  outline: 3px solid #0875be;
+  outline-offset: 3px;
+}
+
+.eh-requestor-switch .shimmer::before,
+.eh-enroll-sequence .shimmer::before {
+  content: none;
+}
+
+.eh-requestor-switch .eh-requestor-caption,
+.eh-enroll-sequence .eh-enroll-caption {
+  margin-top: .75rem;
+  font-size: .9rem;
+  color: #53677a;
+}
+
+.eh-diagram-frame {
+  overflow-x: auto;
+  padding: .25rem;
+  border: 1px solid #c8dff1;
+  border-radius: 1rem;
+  background: #f3f9ff;
+}
+
+.eh-diagram-frame p {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+}
+
+.eh-diagram-frame a.img-link {
+  display: block;
+  width: 100%;
+}
+
+.eh-diagram-frame .eh-architecture-diagram {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: auto;
+}
+
+.eh-contact-form fieldset {
+  display: grid;
+  gap: .5rem;
+  max-width: 42rem;
+}
+
+.eh-contact-form label {
+  margin-top: .75rem;
+  font-weight: 600;
+}
+
+.eh-contact-form input,
+.eh-contact-form textarea {
+  width: 100%;
+  padding: .65rem;
+  border: 1px solid #71869b;
+  border-radius: .4rem;
+  background: #fff;
+  color: #172f4a;
+}
+
+.eh-contact-form button {
+  justify-self: start;
+  margin-top: 1rem;
+  padding: .7rem 1rem;
+  border: 0;
+  border-radius: .4rem;
+  background: #07599b;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.eh-contact-form :focus-visible {
+  outline: 3px solid #0875be;
+  outline-offset: 3px;
+}
+
+@media (max-width: 576px) {
+  .eh-diagram-frame p {
+    width: 800px;
+  }
+
+  .eh-landing .eh-hero,
+  .eh-landing .eh-trust {
+    grid-template-columns: 1fr;
+  }
+
+  .eh-hero-visual {
+    width: 12rem;
+  }
+
+  .eh-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

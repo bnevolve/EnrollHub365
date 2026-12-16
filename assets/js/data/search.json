@@ -1,0 +1,30 @@
+---
+layout: compress
+---
+[
+  {
+    "title": {{ site.title | jsonify }},
+    "url": {{ '/' | relative_url | jsonify }},
+    "categories": "",
+    "tags": "",
+    "content": {{ site.description | jsonify }}
+  }
+  {% for tab in site.tabs %}
+  ,{
+    "title": {{ tab.title | jsonify }},
+    "url": {{ tab.url | relative_url | jsonify }},
+    "categories": "",
+    "tags": "",
+    "content": {{ tab.description | default: '' | jsonify }}
+  }
+  {% endfor %}
+  {% for post in site.posts %}
+  ,{
+    "title": {{ post.title | jsonify }},
+    "url": {{ post.url | relative_url | jsonify }},
+    "categories": {{ post.categories | join: ', ' | jsonify }},
+    "tags": {{ post.tags | join: ', ' | jsonify }},
+    "content": {{ post.excerpt | markdownify | strip_html | normalize_whitespace | truncate: 250 | jsonify }}
+  }
+  {% endfor %}
+]

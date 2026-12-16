@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1110" viewBox="0 0 1200 1110" role="img" aria-labelledby="title description">
+  <title id="title">EnrollHub365 conceptual architecture</title>
+  <desc id="description">Managers use RequestorEnroll365, administrators use AdminEnroll365, and approvers use one-time links. Both portals and approvers connect to the Deploy365 Azure Function. Entra ID authenticates the portals and Key Vault supplies secrets to the function. Deploy365 connects to storage, Microsoft Graph, Azure resources and notifications. The accompanying page lists all connections in text.</desc>
+  <defs>
+    <linearGradient id="header" x1="0" x2="1">
+      <stop offset="0" stop-color="#051b39" stop-opacity=".98"/>
+      <stop offset="1" stop-color="#093768" stop-opacity=".78"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#0874be"/>
+    </marker>
+    <marker id="arrow-security" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#007c73"/>
+    </marker>
+    <clipPath id="frame"><rect width="1200" height="1110" rx="22"/></clipPath>
+    <clipPath id="header-frame"><rect width="1200" height="165"/></clipPath>
+    <style>
+      .heading{font:700 33px Arial,sans-serif;fill:#fff}
+      .subheading{font:19px Arial,sans-serif;fill:#dbf2ff}
+      .label{font:700 16px Arial,sans-serif;fill:#326489;letter-spacing:1.5px}
+      .name{font:700 22px Arial,sans-serif;fill:#0a315a}
+      .detail{font:18px Arial,sans-serif;fill:#35536b}
+      .minor{font:16px Arial,sans-serif;fill:#35536b}
+      .light-name{font:700 25px Arial,sans-serif;fill:#fff}
+      .light-detail{font:18px Arial,sans-serif;fill:#e2f5ff}
+      .node{fill:#fff;stroke:#bcd8eb;stroke-width:2}
+      .security{fill:#edfaf7;stroke:#8dcfc1;stroke-width:2}
+      .flow{fill:none;stroke:#0874be;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#arrow)}
+      .secure-flow{fill:none;stroke:#007c73;stroke-width:3;stroke-dasharray:8 7;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#arrow-security)}
+      .line-label{font:700 16px Arial,sans-serif;fill:#006b63}
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="1110" fill="#f3f9ff"/>
+    <image href="architecture-illustration.jpg" x="0" y="-180" width="1200" height="590" preserveAspectRatio="xMidYMid slice" clip-path="url(#header-frame)"/>
+    <rect width="1200" height="165" fill="url(#header)"/>
+    <text class="heading" x="42" y="67">Three connected parts, one automation engine</text>
+    <text class="subheading" x="42" y="104">Conceptual overview · validate the configuration in your tenant</text>
+
+    <text class="label" x="42" y="205">PEOPLE</text>
+    <text class="label" x="42" y="650">AUTOMATION AND SECRETS</text>
+
+    <path class="flow" d="M160 306 V390"/>
+    <path class="flow" d="M450 306 V390"/>
+    <path class="flow" d="M160 470 V565 H465 V680"/>
+    <path class="flow" d="M450 470 V530 H600 V680"/>
+    <path class="flow" d="M1030 306 V585 H735 V680"/>
+    <path class="secure-flow" d="M665 430 H570"/>
+    <path class="secure-flow" d="M780 390 V345 H464 Q450 330 436 345 H250 V390"/>
+    <path class="secure-flow" d="M900 720 H810"/>
+    <path class="flow" d="M465 780 V830 H165 V960"/>
+    <path class="flow" d="M550 780 V865 H455 V960"/>
+    <path class="flow" d="M650 780 V895 H745 V960"/>
+    <path class="flow" d="M780 780 V925 H1035 V960"/>
+
+    <text class="line-label" x="588" y="333">Authentication</text>
+    <text class="minor" x="902" y="385">One-time</text>
+    <text class="minor" x="902" y="407">approval link</text>
+    <rect x="824" y="705" width="66" height="25" rx="5" fill="#f3f9ff"/>
+    <text class="line-label" x="831" y="723">Secrets</text>
+
+    <rect class="node" x="40" y="230" width="240" height="76" rx="14"/>
+    <text class="name" x="160" y="276" text-anchor="middle">HR &amp; managers</text>
+    <rect class="node" x="330" y="230" width="240" height="76" rx="14"/>
+    <text class="name" x="450" y="276" text-anchor="middle">ICT administrators</text>
+    <rect class="node" x="900" y="230" width="260" height="76" rx="14"/>
+    <text class="name" x="1030" y="276" text-anchor="middle">Approvers</text>
+
+    <rect class="node" x="40" y="390" width="240" height="80" rx="14"/>
+    <text class="name" x="160" y="422" text-anchor="middle" textLength="213" lengthAdjust="spacingAndGlyphs">RequestorEnroll365</text>
+    <text class="detail" x="160" y="450" text-anchor="middle">Self-service portal</text>
+    <rect class="node" x="330" y="390" width="240" height="80" rx="14"/>
+    <text class="name" x="450" y="422" text-anchor="middle">AdminEnroll365</text>
+    <text class="detail" x="450" y="450" text-anchor="middle">Administration portal</text>
+    <rect class="security" x="665" y="390" width="230" height="80" rx="14"/>
+    <text class="name" x="780" y="422" text-anchor="middle">Microsoft Entra ID</text>
+    <text class="detail" x="780" y="450" text-anchor="middle">SSO · MFA · RBAC</text>
+
+    <rect x="390" y="680" width="420" height="100" rx="16" fill="#07599b"/>
+    <text class="light-name" x="600" y="721" text-anchor="middle">Deploy365</text>
+    <text class="light-detail" x="600" y="753" text-anchor="middle">Azure Function App · automation engine</text>
+    <rect class="security" x="900" y="680" width="260" height="80" rx="14"/>
+    <text class="name" x="1030" y="727" text-anchor="middle">Azure Key Vault</text>
+
+    <rect class="node" x="40" y="960" width="250" height="112" rx="14"/>
+    <text class="name" x="165" y="995" text-anchor="middle">Azure storage</text>
+    <text class="detail" x="165" y="1024" text-anchor="middle">Requests · settings</text>
+    <text class="detail" x="165" y="1051" text-anchor="middle">Audit records</text>
+    <rect class="node" x="330" y="960" width="250" height="112" rx="14"/>
+    <text class="name" x="455" y="995" text-anchor="middle">Microsoft Graph</text>
+    <text class="detail" x="455" y="1024" text-anchor="middle">Entra ID · Intune</text>
+    <text class="detail" x="455" y="1051" text-anchor="middle">Licences</text>
+    <rect class="node" x="620" y="960" width="250" height="112" rx="14"/>
+    <text class="name" x="745" y="995" text-anchor="middle">Azure resources</text>
+    <text class="detail" x="745" y="1024" text-anchor="middle">Windows 365 · AVD</text>
+    <text class="minor" x="745" y="1051" text-anchor="middle">ARM · Logic Apps · pipelines</text>
+    <rect class="node" x="910" y="960" width="250" height="112" rx="14"/>
+    <text class="name" x="1035" y="995" text-anchor="middle">Notifications</text>
+    <text class="detail" x="1035" y="1024" text-anchor="middle">In-app · email</text>
+    <text class="minor" x="1035" y="1051" text-anchor="middle">Email requires configuration</text>
+  </g>
+  <rect x="1" y="1" width="1198" height="1108" rx="22" fill="none" stroke="#bfd8eb" stroke-width="2"/>
+</svg>

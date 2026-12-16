@@ -1,0 +1,65 @@
+theme: jekyll-theme-chirpy
+lang: en
+title: EnrollHub365
+tagline: Self-service enrollment for Microsoft cloud workplaces
+description: >-
+  EnrollHub365 coordinates requests and lifecycle workflows for Windows 365
+  Cloud PCs and Azure Virtual Desktop.
+url: ""
+baseurl: ""
+github:
+  username: bnevolve
+social:
+  name: EnrollHub365
+theme_mode: light
+avatar: /assets/img/enrollhub365/icon.png
+toc: true
+pwa:
+  enabled: false
+collections:
+  tabs:
+    output: true
+    sort_by: order
+defaults:
+  - scope:
+      path: ""
+      type: tabs
+    values:
+      layout: page
+      toc: false
+      comments: false
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      permalink: /posts/:title/
+sass:
+  style: compressed
+plugins:
+  - jekyll-sitemap
+  - jekyll-archives
+  - jekyll-seo-tag
+  - jekyll-include-cache
+jekyll-archives:
+  enabled: [categories, tags]
+  layouts:
+    category: category
+    tag: tag
+  permalinks:
+    category: /categories/:name/
+    tag: /tags/:name/
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - README.md
+  - publications/HomePage-Instructions.md
+  - publications/CiopilotInstructions
+  - publications/EnrollHub365Introduction.pptx
+  - publications/readme.md
+  - pageimages
+  - Marketing/Videos
+  - Logos
+  - EnrollHub365_Introduction.pdf
+  - EnrollHub365_solution_Intro.pdf
