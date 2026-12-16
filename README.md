@@ -48,7 +48,7 @@ The `bnevolve/EnrollHub365` repository currently has no Pages site configured. A
 2. Open **Repository Settings → Pages → Build and deployment**, then set **Source** to **GitHub Actions**. Do not select **Deploy from a branch**; the workflow uploads the Jekyll build as a Pages artifact.
 3. Check **Actions → Deploy Jekyll site to GitHub Pages**. On a successful run, use the site URL shown in the workflow summary and in **Settings → Pages**.
 
-The workflow builds only on pushes to `main`. It uses the Pages action outputs for the actual site origin and base path, so the project-site path is not hard-coded in Jekyll configuration. Configure any required branch protection and `github-pages` environment reviewers before enabling deployment. The workflow file alone does not enable Pages or publish the site. See [GitHub Pages publishing guidance](https://docs.github.com/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
+The workflow builds only on pushes to `main`. It writes the Pages action's actual origin and base path into a temporary Jekyll config for that run, so the project-site path is not hard-coded in repository configuration. Configure any required branch protection and `github-pages` environment reviewers before enabling deployment. The workflow file alone does not enable Pages or publish the site. See [GitHub Pages publishing guidance](https://docs.github.com/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
 
 The Project page uses `/Project/`; `product-redirect.html` keeps existing `/product/` links working with a client-side redirect on the static site.
 
