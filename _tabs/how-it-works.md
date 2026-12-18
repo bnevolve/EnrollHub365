@@ -4,6 +4,7 @@ description: An administrator and requestor journey from Entra group setup to a 
 icon: fas fa-route
 order: 1.5
 permalink: /how-it-works/
+hero_image: /assets/img/enrollhub365/cloud-network.jpg
 ---
 
 <div class="eh-guide" markdown="1">

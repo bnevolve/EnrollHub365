@@ -4,6 +4,7 @@ description: Prepare an email request for more information about EnrollHub365.
 icon: fas fa-envelope
 order: 4
 permalink: /request-more-info/
+hero_image: /assets/img/enrollhub365/cloud-network.jpg
 ---
 
 ## Request more information

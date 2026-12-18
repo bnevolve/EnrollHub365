@@ -118,7 +118,7 @@ The portals and Azure Functions engine work with Microsoft Entra ID, Microsoft G
 
 Choose a low-risk scenario, name its owners and test success and failure paths. Confirm licences and actual workplace readiness in Microsoft services.
 
-[Project details]({{ '/Project/' | relative_url }}) · [Downloads]({{ '/downloads/' | relative_url }})
+[Request more info]({{ '/request-more-info/' | relative_url }}) · [Downloads]({{ '/downloads/' | relative_url }})
 
 </section>
 
