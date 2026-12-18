@@ -4,6 +4,7 @@ description: Stakeholder and administrator introduction presentations.
 icon: fas fa-download
 order: 3
 permalink: /downloads/
+hero_image: /assets/img/enrollhub365/cloud-network.jpg
 ---
 
 These introductions are provided from the project repository:

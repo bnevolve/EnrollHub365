@@ -4,6 +4,7 @@ description: Microsoft Entra ID, Azure Functions, Microsoft Graph, security and 
 icon: fas fa-diagram-project
 order: 2
 permalink: /architecture/
+hero_image: /assets/img/enrollhub365/architecture-illustration.jpg
 ---
 
 ## Three connected parts

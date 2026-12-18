@@ -7,16 +7,48 @@ layout: default
 
 <article class="px-1">
   {% if page.layout == 'page' or page.collection == 'tabs' %}
-    {% unless page.hide_title %}
+    {% if page.collection == 'tabs' %}
+      {% assign tab_key = page.title | downcase %}
+      {% assign title = site.data.locales[lang].tabs[tab_key] | default: page.title %}
+      <header class="eh-page-hero"{% if page.hero_image %} style="--eh-page-hero-image: url('{{ page.hero_image | relative_url }}')"{% endif %}>
+        <div class="eh-page-hero-copy">
+          <h1>{{ title }}</h1>
+          <p>{{ page.description }}</p>
+        </div>
+      </header>
+    {% elsif page.hide_title != true %}
       {% assign tab_key = page.title | downcase %}
       {% assign title = site.data.locales[lang].tabs[tab_key] | default: page.title %}
       <h1 class="dynamic-title">
         {{ title }}
       </h1>
-    {% endunless %}
+    {% endif %}
     <div class="content">
       {{ content }}
     </div>
+    {% assign next_tab = nil %}
+    {% if page.url == '/' %}
+      {% assign next_tab = site.tabs | first %}
+    {% elsif page.collection == 'tabs' %}
+      {% assign use_next_tab = false %}
+      {% for tab in site.tabs %}
+        {% if use_next_tab %}
+          {% assign next_tab = tab %}
+          {% break %}
+        {% endif %}
+        {% if tab.url == page.url %}
+          {% assign use_next_tab = true %}
+        {% endif %}
+      {% endfor %}
+    {% endif %}
+    {% if next_tab %}
+      <nav class="eh-next-page" aria-label="Next page">
+        <a href="{{ next_tab.url | relative_url }}" aria-label="Next page: {{ next_tab.title | escape }}">
+          <span aria-hidden="true">&darr;</span>
+        </a>
+        <span>{{ next_tab.title | escape }}</span>
+      </nav>
+    {% endif %}
   {% else %}
     {{ content }}
   {% endif %}
