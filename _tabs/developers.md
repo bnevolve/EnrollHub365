@@ -1,6 +1,6 @@
 ---
-title: Developers
-description: Developer resources for EnrollHub365 and Deploy365.
+title: Project Development
+description: Developer resources for EnrollHub365.
 icon: fas fa-code
 order: 2.5
 permalink: /developers/
@@ -16,9 +16,8 @@ The current focus is on finalizing the remaining features, adding the SQL integr
 ## Development Roadmap
 
 The development roadmap outlines the key milestones and planned features for EnrollHub365 and Deploy365:
-- **Q1 2027:** Finalize design and architecture, begin development of remaining features and finding organizations who want to participate for the pilot phase.
-- **Q2 2027:** Completing remaining features and initiate pilot testing.
-- **Q3 2027:** Gather feedback from pilot testing, address any issues, and refine the solution to GA readiness.
+- **Q1 2027:** Completing remaining features,finding organizations who want to participate for the pilot phase and initiate pilot testing.
+- **Q2 2027:** Gather feedback from pilot testing, address any issues, and refine the solution to GA readiness.
 
 if you are interested in participating in the pilot phase, please reach out to the project team to express your interest using the contact forms and discuss potential collaboration opportunities.
 
