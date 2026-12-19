@@ -19,6 +19,71 @@
   display: none;
 }
 
+.eh-page-hero {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(1.5rem, 4vw, 3rem);
+  border-radius: 1.25rem;
+  background:
+    linear-gradient(100deg, #061d3d 5%, rgb(6 29 61 / 95%) 45%, rgb(6 36 75 / 70%) 100%),
+    var(--eh-page-hero-image) center / cover no-repeat,
+    #061d3d;
+  box-shadow: 0 1.2rem 2.5rem rgb(8 45 84 / 20%);
+  color: #fff;
+}
+
+.eh-page-hero-copy {
+  max-width: 42rem;
+}
+
+.eh-page-hero h1 {
+  margin: 0 0 .75rem;
+  color: #fff;
+  font-size: clamp(1.8rem, 3.2vw, 2.6rem);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.eh-page-hero p {
+  margin: 0;
+  color: #fff;
+  line-height: 1.7;
+}
+
+.eh-next-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: .45rem;
+  margin: 3rem 0 1rem;
+  color: #07599b;
+  font-weight: 600;
+}
+
+.eh-next-page a {
+  display: grid;
+  width: 3rem;
+  height: 3rem;
+  place-items: center;
+  border: 2px solid #07599b;
+  border-radius: 50%;
+  background: #fff;
+  color: #07599b;
+  font-size: 1.5rem;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.eh-next-page a:hover {
+  background: #07599b;
+  color: #fff;
+}
+
+.eh-next-page a:focus-visible {
+  outline: 3px solid #0875be;
+  outline-offset: 3px;
+}
+
 .eh-landing {
   color: #172f4a;
 }
@@ -141,23 +206,26 @@
 }
 
 .eh-bridge {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) auto minmax(0, 1.25fr) auto minmax(0, 1fr);
   align-items: center;
-  justify-content: center;
-  gap: .75rem;
-  padding: 1.25rem;
+  gap: clamp(.15rem, 1vw, .75rem);
+  padding: clamp(.4rem, 2vw, 1.25rem);
   border: 1px solid #d5e7f6;
   border-radius: 1rem;
   background: linear-gradient(100deg, #f3f9ff, #e6f4ff);
+  font-size: clamp(.75rem, 2.5vw, 1rem);
   font-weight: 600;
+  text-align: center;
 }
 
 .eh-bridge span:nth-child(odd) {
-  padding: .7rem 1rem;
+  min-width: 0;
+  padding: .7rem clamp(.1rem, 1vw, 1rem);
   border-radius: .6rem;
   background: #fff;
   box-shadow: 0 .2rem .7rem rgb(9 45 83 / 8%);
+  overflow-wrap: anywhere;
 }
 
 .eh-bridge span:nth-child(3) {
