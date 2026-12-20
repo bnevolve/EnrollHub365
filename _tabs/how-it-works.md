@@ -29,7 +29,7 @@ The creation process adds the selected group to the configured Enroll365 adminis
 
 An administrative unit is an Entra container used to scope directory administration. Here it also identifies groups associated with Enroll365. The enroll group is the application's configuration context for the linked Entra group, not a separate Entra group. Adding a group to an administrative unit does **not** add its members to that unit or grant them administrative roles. [Learn about administrative units](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/administrative-units).
 
-Select an image to continue through the setup sequence. The group and user details shown are examples.
+The setup images rotate automatically; select an image to continue manually, or hover over it to pause. The group and user details shown are examples.
 
 <div class="eh-enroll-sequence" markdown="1">
 {::nomarkdown}
@@ -128,7 +128,7 @@ For another enroll group, repeat the group setup, review its settings and assign
 
 In **RequestorEnroll365**, a requestor opens an available card, selects a group if prompted and starts a request. Depending on the card and group settings, they select a user and job profile, schedule access and supply any required details.
 
-Select either image to switch between the request cards and the request form.
+The images rotate automatically between the request cards and the request form; select an image to switch manually, or hover over it to pause.
 
 <div class="eh-requestor-switch" markdown="1">
 {::nomarkdown}
@@ -155,3 +155,5 @@ Requestors can follow their requests; administrators can inspect the workflow's 
 [Explore the Project]({{ '/Project/' | relative_url }}) · [View architecture]({{ '/architecture/' | relative_url }})
 
 </div>
+
+<script defer src="{{ '/assets/js/how-it-works.js' | relative_url }}"></script>
