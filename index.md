@@ -13,7 +13,7 @@ comments: false
 
 <div class="eh-hero-copy" markdown="1">
 
-**Cloud workplaces, coordinated**
+**Microsoft Cloud workplaces, coordinated**
 
 # Give people the workplace they need
 
@@ -57,7 +57,7 @@ HR and managers use **RequestorEnroll365** to submit and track requests. ICT use
 <li>Request</li><li>Resolve</li><li>Run</li><li>Monitor</li><li>Verify</li>
 </ol>
 
-Steps can include scheduling, licence checks and notifications. A completed workflow does not itself prove a Cloud PC or desktop is ready: verify the outcome in the target service. [See how it works]({{ '/Project/' | relative_url }}).
+Steps can include scheduling, licence checks and notifications. A completed workflow does not itself prove a Cloud PC or desktop is ready: verify the outcome in the target service. [See how it works]({{ '/how-it-works/' | relative_url }}).
 
 </section>
 
@@ -76,7 +76,7 @@ Steps can include scheduling, licence checks and notifications. A completed work
 <div class="eh-card" markdown="1">
 <i class="fas fa-sliders" aria-hidden="true"></i>
 
-**ICT teams** can reuse workflows, manage approvals and monitor requests.
+**ICT teams** can assign Entra groups for request fulfillment, reuse workflows, manage approvals and monitor requests.
 </div>
 
 <div class="eh-card" markdown="1">
