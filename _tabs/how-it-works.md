@@ -9,15 +9,9 @@ hero_image: /assets/img/enrollhub365/cloud-network.jpg
 
 <div class="eh-guide" markdown="1">
 
-<div class="eh-guide-intro" markdown="1">
 
-**From setup to self-service**
 
-Administrators connect an eligible Microsoft Entra group, prepare a reusable workflow and publish request cards. Requestors use the cards available to them, while administrators monitor progress and verify the outcome.
-
-</div>
-
-## Overview of all steps
+## From setup to self-service
 
 {::nomarkdown}
 <ol class="eh-steps-overview" aria-label="Overview of all steps">
