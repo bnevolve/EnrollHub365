@@ -370,6 +370,88 @@
   margin-top: 0;
 }
 
+.eh-steps-overview {
+  margin: 1.5rem 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  gap: 1rem;
+  counter-reset: none;
+
+  li {
+    position: relative;
+    margin: 0;
+    padding: 0;
+  }
+
+  a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+    padding: 1rem .75rem;
+    text-align: center;
+    text-decoration: none;
+    color: #1d3a4f;
+    border: 1px solid #d5e4ef;
+    border-radius: 1rem;
+    background: #f8fbff;
+    border-bottom: 1px solid #d5e4ef;
+
+    &:hover {
+      border-color: #0875be;
+      background: #eaf5fd;
+    }
+  }
+
+  .eh-step-num {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.25rem;
+    height: 2.25rem;
+    margin-bottom: .5rem;
+    border-radius: 50%;
+    background: #0875be;
+    color: #fff;
+    font-weight: 700;
+  }
+
+  .eh-step-icon {
+    font-size: 1.4rem;
+    margin-bottom: .35rem;
+    color: #0875be;
+  }
+
+  .eh-step-label {
+    font-size: .9rem;
+    font-weight: 600;
+    line-height: 1.3;
+  }
+
+  .eh-step-role {
+    margin-top: .35rem;
+    font-size: .72rem;
+    text-transform: uppercase;
+    letter-spacing: .04em;
+    color: #5b7488;
+  }
+
+  .eh-step-requestor a {
+    background: #f3faf4;
+    border-color: #cfe6d3;
+
+    .eh-step-num {
+      background: #2e7d32;
+    }
+
+    .eh-step-icon {
+      color: #2e7d32;
+    }
+  }
+}
+
 .eh-guide-image {
   display: block;
   max-width: 100%;

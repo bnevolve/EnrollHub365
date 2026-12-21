@@ -17,6 +17,19 @@ Administrators connect an eligible Microsoft Entra group, prepare a reusable wor
 
 </div>
 
+## Overview of all steps
+
+{::nomarkdown}
+<ol class="eh-steps-overview" aria-label="Overview of all steps">
+  <li><a href="#1-assign-an-entra-group-as-enroll-enabled-group"><span class="eh-step-num">1</span><i class="eh-step-icon fas fa-users-cog" aria-hidden="true"></i><span class="eh-step-label">Assign Entra group</span><span class="eh-step-role">Administrator</span></a></li>
+  <li><a href="#2-design-a-workflow-for-the-environment"><span class="eh-step-num">2</span><i class="eh-step-icon fas fa-project-diagram" aria-hidden="true"></i><span class="eh-step-label">Design workflow</span><span class="eh-step-role">Administrator</span></a></li>
+  <li><a href="#3-prepare-group-settings"><span class="eh-step-num">3</span><i class="eh-step-icon fas fa-sliders-h" aria-hidden="true"></i><span class="eh-step-label">Prepare group settings</span><span class="eh-step-role">Administrator</span></a></li>
+  <li><a href="#4-test-and-publish-request-cards"><span class="eh-step-num">4</span><i class="eh-step-icon fas fa-id-card" aria-hidden="true"></i><span class="eh-step-label">Test and publish cards</span><span class="eh-step-role">Administrator</span></a></li>
+  <li><a href="#5-reuse-and-maintain"><span class="eh-step-num">5</span><i class="eh-step-icon fas fa-recycle" aria-hidden="true"></i><span class="eh-step-label">Reuse and maintain</span><span class="eh-step-role">Administrator</span></a></li>
+  <li class="eh-step-requestor"><a href="#6-start-and-follow-a-request"><span class="eh-step-num">6</span><i class="eh-step-icon fas fa-paper-plane" aria-hidden="true"></i><span class="eh-step-label">Start and follow a request</span><span class="eh-step-role">Requestor</span></a></li>
+</ol>
+{:/nomarkdown}
+
 ## Administrator journey
 
 <div class="eh-guide-step" markdown="1">
