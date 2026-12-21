@@ -23,7 +23,7 @@ hero_image: /assets/img/enrollhub365/cloud-network.jpg
 </ol>
 {:/nomarkdown}
 
-## Administrator journey
+## The Administrator journey
 
 <div class="eh-guide-step" markdown="1">
 
@@ -123,7 +123,7 @@ For another enroll group, repeat the group setup, review its settings and assign
 </div>
 
 
-## Requestor journey
+## The Requestor journey
 
 <div class="eh-guide-step" markdown="1">
 
