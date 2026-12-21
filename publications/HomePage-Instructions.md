@@ -15,7 +15,9 @@ The home page must, within ~60 seconds of reading, let a manager answer:
 3. Who does what (personas) and how does a request flow end-to-end?
 4. How is it built (architecture, security) and does it fit my Microsoft environment?
 
-Success = a single, scannable, visual page with a clear call to action, no unsupported claims (see section 9).
+Success = a concise, scannable, visual home page with a clear next step and no unsupported claims (see section 9). Use progressive disclosure: introduce each subject at a high level on the home page and move the detail to relevant subpages.
+
+**Reading-time budget:** target 300–400 visible words for the complete home page, excluding navigation and footer; 400 words is the maximum. At an assumed 200 words per minute, that is at most two minutes to read. A visitor should be able to grasp the essentials by scanning headings, visuals and summaries in about 60 seconds. Count the rendered visible copy, including cards and link labels, before publishing. If it exceeds the budget, shorten it and move detail to a linked subpage rather than hiding a long article in expandable panels.
 
 ---
 
@@ -28,8 +30,8 @@ Repository root: `EnrollHub365` (paths below are relative to it).
 | Logo | `Logos/EnrollHub365.png` (alt: `Logos/Designer (26).png`, `(27).png`) | Site avatar/header, hero |
 | Marketing images | `Marketing/Designer (15).png`, `(18)`, `(22)`, `(24)`, `(25)` | Hero / section banners (review each, pick best fit) |
 | Intro video | `Marketing/Videos/EnrollHub365Introduction.mp4` | Embedded product walkthrough (see 6.9) |
-| Requestor screenshots | `pageimages/requestor/*.png' | Persona: Requestor |
-| Admin screenshots | `pageimages/Admin/*.png` | Persona: Administrator |
+| Requestor screenshots | `pageimages/requestor/*.jpg' | Persona: Requestor |
+| Admin screenshots | `pageimages/Admin/*.JPG` | Persona: Administrator |
 | Decks | `publications/EnrollHub365Introduction.pptx` / `.pdf`, `publications/EnrollHub365IntroAdmins.pptx`, root `EnrollHub365_Introduction.pdf`, `EnrollHub365_solution_Intro.pdf` | Download links |
 | README | `README.md` | Product definition |
 
@@ -59,7 +61,7 @@ Product definition (from README): *EnrollHub365 is a cloud-native self-service e
 5. **Layout in Markdown**: use HTML + small CSS in `assets/css/custom` (via `_sass/custom` or `assets/css/jekyll-theme-chirpy.scss` override) for the card grids (persona cards, benefit cards). Keep a Markdown table fallback so the page still reads without CSS.
 6. **Diagrams**: enable Mermaid in front matter (`mermaid: true`) for the flow and architecture diagrams in 6.6/6.7, **or** export them as PNG/SVG and embed (preferred if Mermaid renders poorly in the theme).
 7. **Video**: use a `<video controls poster="...">` tag pointing to the mp4 in `assets/video/` (check file size; if > 50 MB, host on YouTube/Stream and embed with `{% include embed/youtube.html id='…' %}`).
-8. **Navigation/CTA**: add `_tabs` entries later (Requestor, Administrator, Architecture, Downloads). On the home page, link to them with `{{ '/slug/' | relative_url }}`; if pages do not exist yet, link to the deck downloads only.
+8. **Navigation/CTA**: follow the expandable site model in section 5.1. Use Chirpy's navigation conventions for top-level sections and `{{ '/slug/' | relative_url }}` for internal links. Link only to pages and downloads that actually exist in the published site; create a relevant subpage when moving detailed content there, or omit its link until it exists.
 9. All links must use `relative_url`; set `lang`, and verify with `bundle exec jekyll serve` that there are no broken links or oversized images.
 
 ---
@@ -67,7 +69,7 @@ Product definition (from README): *EnrollHub365 is a cloud-native self-service e
 ## 4. Visual design guidelines (marketing)
 
 - **Look & feel:** clean, light, Microsoft-ecosystem adjacent; generous white space; one accent colour taken from the logo; consistent rounded cards with soft shadow.
-- **Visual rhythm:** every screen-height section = 1 headline + 1–3 short sentences + **1 visual** (icon row, diagram, screenshot, or card grid). No wall of text (max ~60 words per block).
+- **Visual rhythm:** use short headlines, concise summaries and a few purposeful visuals (icon row, diagram or screenshot); combine related topics rather than giving every subject its own screen-height section. No wall of text.
 - **Icons:** use Font Awesome (already in Chirpy) – e.g. `fa-user-tie` (HR/managers), `fa-server` (ICT), `fa-building` (ISP), `fa-bolt`, `fa-shield-halved`, `fa-diagram-project`, `fa-cloud`.
 - **Screenshots:** frame in a browser-style `.shadow` image, add 1-line caption stating what the viewer sees and the persona it belongs to.
 - **Headlines:** benefit-first ("Give every employee a Cloud PC – without adding to ICT's to-do list"), not feature-first.
@@ -76,27 +78,44 @@ Product definition (from README): *EnrollHub365 is a cloud-native self-service e
 
 ---
 
-## 5. Page structure (in order)
+## 5. Home page structure
 
-| # | Section | Visual | Key persona |
-|---|---|---|---|
-| 1 | Hero | Logo + marketing image + 2 CTAs | all |
-| 2 | The idea – how it was born | Before/after or "bridge" graphic | managers |
-| 3 | The problem today | 4 icon cards | HR, ICT managers |
-| 4 | What is EnrollHub365 | 3 pillars: Automate / Orchestrate / Standardize | all |
-| 5 | How it works (request → outcome) | 5-step flow diagram | all |
-| 6 | Personas & their components | 3 persona cards + 2 app screenshots | all |
-| 7 | Benefits per stakeholder | 4–5 benefit cards | all |
-| 8 | Architecture | Layered diagram + component table | ICT managers, ISPs |
-| 9 | Security & governance | icon list | ICT managers |
-| 10 | Why it benefits Infrastructure Service Providers | 6 benefit cards + "multi-customer" diagram | ISPs |
-| 11 | See it in action | Video + screenshot gallery | all |
-| 12 | Honest scope / pilot approach | callout + 3 next steps | managers |
-| 13 | Resources & CTA | download links, contact | all |
+Use the following compact sequence, combining related subjects. The word allocations are targets within the 400-word maximum; links and cards count toward the total. Do not reproduce all of section 6 on the home page.
+
+| Section | Target | Home page content | Optional deeper content |
+|---|---:|---|---|
+| Hero | 45 words | Value proposition and available next step | Product overview |
+| The idea and problem | 55 words | Why business-led Cloud PC requests should not add ICT workload | Origin and context |
+| How it works and components | 85 words | Short request-to-verified-outcome flow; introduce RequestorEnroll365, AdminEnroll365 and Deploy365 | Workflow, personas and architecture |
+| Benefits | 100 words | Concise value for HR/business managers, ICT, end users and infrastructure service providers | Stakeholder and provider details |
+| Architecture and trust | 65 words | Microsoft-based architecture and governance at a high level; outcomes require verification | Architecture, integrations and security |
+| Next steps and resources | 50 words | Controlled pilot and links to available resources | Pilot guidance and downloads |
+
+Use a small number of useful visuals, for example a hero image and one simplified flow or architecture diagram. A screenshot or video can be linked from a relevant subpage rather than embedded on the home page. Offer descriptive “Learn more” links next to the relevant summaries when those subpages exist.
+
+### 5.1 Expandable site model
+
+Design navigation and URLs so that additional sections can be added without reorganizing the home page. Proposed information architecture (names and paths are examples; check the existing site before choosing final routes):
+
+| Section | Example route | Purpose |
+|---|---|---|
+| Home | `/` | High-level introduction and links to the main topics |
+| Product | `/product/` | Origin, stakeholder benefits, personas and request journey; split into topic pages as needed |
+| Architecture | `/architecture/` | Components, integrations, governance, prerequisites and verification |
+| Developer documentation | `/developers/` |  Entry point to setup, architecture and technical documentation, organized into topic pages |
+| Downloads | `/downloads/` | Future catalog of available, verified publications and other downloadable resources |
+| News | `/news/` | Future updates, announcements and release news, with individual dated articles |
+| Blogs     | /blogs/         | Using for adding blogs about the project                                                                               |
+
+Use stable, descriptive permalinks, hierarchical topic pages and normal Jekyll/Chirpy navigation rather than hard-coding every future page into the home page. Where supported by the installed Chirpy version, use its `_tabs` convention for top-level navigation and `_posts` for dated news; verify theme behavior and route collisions in the actual site. Keep developer documentation and downloads as maintainable Markdown pages, with collections only if the site needs them. Use baseurl-aware internal links.
+
+Future sections are an extensibility requirement, not a request to invent content or build empty pages. Add navigation entries only when they have real published destinations, and keep deeper pages accessible from both their parent section and relevant home-page summaries. A lightweight product or architecture subpage should be created as part of the first implementation if needed to keep the home page within budget.
 
 ---
 
-## 6. Content (copy-ready; the agent may polish wording but must keep meaning)
+## 6. Content source bank
+
+The following is source material for the whole site, **not a requirement to place all of it on the home page**. Condense it to fit the section 5 budget and move relevant details, tables, diagrams, screenshots and longer explanations to linked subpages. Preserve the caveats in section 9 wherever claims are made.
 
 ### 6.1 Hero
 - **Headline:** *Cloud PCs for everyone who needs one – without more work for ICT.*
@@ -269,26 +288,21 @@ image: { path: /assets/img/enrollhub365/hero.png, alt: EnrollHub365 }
 mermaid: true
 ---
 
-<!-- 1 HERO -->
-<!-- 2 THE IDEA -->
-<!-- 3 THE PROBLEM -->
-<!-- 4 WHAT IS ENROLLHUB365 -->
-<!-- 5 HOW IT WORKS -->
-<!-- 6 PERSONAS & COMPONENTS -->
-<!-- 7 BENEFITS -->
-<!-- 8 ARCHITECTURE -->
-<!-- 9 SECURITY -->
-<!-- 10 FOR INFRASTRUCTURE SERVICE PROVIDERS -->
-<!-- 11 SEE IT IN ACTION -->
-<!-- 12 RESOURCES -->
+<!-- HERO -->
+<!-- THE IDEA AND PROBLEM -->
+<!-- HOW IT WORKS AND COMPONENTS -->
+<!-- STAKEHOLDER BENEFITS -->
+<!-- ARCHITECTURE AND TRUST -->
+<!-- NEXT STEPS AND AVAILABLE RESOURCES -->
 ```
 Wrap each card grid in `<div class="eh-cards"> <div class="eh-card">…</div> </div>` and style via the custom SCSS (responsive: 3 columns ≥ 992 px, 1 column on mobile).
 
 ---
 
 ## 8. Acceptance checklist
-- [ ] All 12 sections present, in order, with at least one visual each.
-- [ ] Idea/origin story, stakeholder benefits, personas + components, architecture and ISP section included.
+- [ ] Rendered home page has at most 400 visible words excluding navigation and footer; essentials are scannable in about 60 seconds.
+- [ ] Home page summarizes the idea, stakeholder benefits including providers, personas and components, request journey and architecture; detailed material is on linked subpages as needed.
+- [ ] Navigation can accommodate developer documentation, downloads and dated news without restructuring the home page; links and navigation entries point only to published destinations.
 - [ ] Images copied into `assets/img/enrollhub365/`, optimised, with alt text and captions.
 - [ ] Diagrams render (mermaid or PNG) on desktop and mobile.
 - [ ] Site builds with `bundle exec jekyll build` without warnings; links work with the project `baseurl`.
@@ -303,4 +317,4 @@ Wrap each card grid in `<div class="eh-cards"> <div class="eh-card">…</div> </
 - An Enroll Group is an app configuration context, not automatically an Entra group.
 - Windows 365 needs valid licensing and Microsoft-side policies; a licence alone does not create an AVD deployment.
 - ISP positioning is a conceptual benefit; do not name customers, prices or SLAs.
-- Contact details, demo URL, brand colour hex and any pricing must be **provided by the site owner** – leave clearly marked placeholders (`TODO:`) rather than inventing them.
+- Contact details, demo URL, brand colour hex and any pricing must be **provided by the site owner** – leave clearly marked placeholders (`TODO:`) rather than inventing them. For contact use a site form which for the first version will create a Mail to the owners of the Repo/
