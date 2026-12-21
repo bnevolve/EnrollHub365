@@ -21,7 +21,7 @@ Administrators connect an eligible Microsoft Entra group, prepare a reusable wor
 
 <div class="eh-guide-step" markdown="1">
 
-### 1. Connect an enroll group
+### 1. Assign an Entra group as enroll enabled group
 
 In **AdminEnroll365**, select **New Enroll Group** and search for an eligible existing Microsoft Entra group. Choose the supported environment types, select the users for the wizard's **Select Admins** step, then review and confirm the result.
 
