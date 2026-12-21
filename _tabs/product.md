@@ -1,13 +1,13 @@
 ---
-title: Project
-description: RequestorEnroll365, AdminEnroll365, Deploy365, workflows and pilot guidance.
+title: The Project
+description: Requestors, Admininisrator, Scheduling, workflows and pilot guidance.
 icon: fas fa-layer-group
 order: 1
 permalink: /Project/
 hero_image: /assets/img/enrollhub365/cloud-network.jpg
 ---
 
-This Project shall deliver a solution EnrollHub365 which coordinates enrollment and the access lifecycle workflows for Windows 365 Cloud PCs and Azure Virtual Desktop. It brings a request experience for business teams together with configurable controls for ICT.
+This Project will deliver the complete solution EnrollHub365. It is a platform which coordinates enrollment and the access lifecycle workflows for Windows 365 Cloud PCs and Azure Virtual Desktop. It brings a request experience for business teams together with configurable controls for ICT.
 
 ## People and components
 
