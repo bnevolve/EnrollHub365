@@ -8,6 +8,24 @@ The public site uses Jekyll and the Chirpy theme. Install Ruby and Bundler, then
 
 The landing page is `index.md`; published navigation pages live in `_tabs`. Give each tab a `description` for the search index. Add developer documentation, news or blog posts only when real content is ready, using stable descriptive paths and baseurl-aware links. Keep the landing page to at most 400 rendered words excluding navigation and footer.
 
+### Microsoft Forms request pages
+
+The Request more info page links to two separate pages, **Request for information** and **Participating for test and/or pilot**. Their Microsoft Forms URLs are configured in `_data/request_forms.yml` as `form_1` and `form_2`. The existing email-draft option remains separate and does not send or store a request.
+
+1. In Microsoft Forms, open each form and select **Collect responses**. Choose the intended audience; **Anyone can respond** allows external responses if permitted by your organization's settings. Restricted organization-only forms require eligible users to sign in. Consult [Microsoft's sharing instructions](https://support.microsoft.com/en-us/forms/send-a-form-and-collect-responses).
+2. Select **Embed**, copy its code and take only the iframe `src` URL for `embed_url`. Also copy the unshortened response link for `share_url`. Do not paste the iframe HTML. Avoid a shortened link if its host is not supported.
+3. Put the two approved URLs in the corresponding `form_1` or `form_2` entry in `_data/request_forms.yml`, enclosed in YAML quotes. The site accepts HTTPS links on `forms.cloud.microsoft` or `forms.office.com` only; other hosts, credentials, nonstandard ports, whitespace, and invalid URLs are rejected. Set both URLs so visitors can open the form directly if an embedded form is blocked. With JavaScript disabled, neither the embed nor direct link is displayed.
+4. Review the form questions, access settings, and published content with the form owner. This is a public GitHub Pages site: configuration and links are visible to everyone and must contain no secrets, tokens intended to be private, or personal data. Anyone with an eligible link may forward it; Forms access settings govern who can respond. Responses go to Microsoft Forms, not this website. Follow your organization's privacy, consent, retention, and data-handling requirements.
+5. Build locally with both project and root base URLs using the commands below, then test each form in a browser with representative internal and external accounts, including the direct link. Browser privacy settings, sign-in or organizational policies can block embedding. Review the website changes in a PR; when authorized, merge to `main` to trigger the existing GitHub Pages workflow. Confirm the deployment and links after publication.
+
+```powershell
+node --test test/microsoft_form_test.cjs
+bundle exec jekyll build --baseurl /EnrollHub365 --destination "$env:TEMP\enrollhub365-project"
+bundle exec jekyll build --baseurl= --destination "$env:TEMP\enrollhub365-root"
+```
+
+Do not add private form-management or edit links. If a form link requires a different Microsoft host, verify the host and update the allowlist and tests before publishing.
+
 ### API reference publishing
 
 **Only the user-approved sanitized version may be published.** The supplied reference contains unverified security-sensitive material. Never add the raw reference to this repository, a public pull request, or a public preview. A public pull request and its history are public disclosures, even if it is never merged.
