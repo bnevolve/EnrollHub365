@@ -15,17 +15,17 @@ hero_image: /assets/img/enrollhub365/cloud-network.jpg
 
 {::nomarkdown}
 <ol class="eh-steps-overview" aria-label="Overview of all steps">
-  <li><a href="#1-design-a-workflow-for-the-environment"><span class="eh-step-num">1</span><i class="eh-step-icon fas fa-project-diagram" aria-hidden="true"></i><span class="eh-step-label">Design workflow</span><span class="eh-step-role">Administrator</span></a></li>
-  <li><a href="#2-assign-an-entra-group-as-enroll-enabled-group"><span class="eh-step-num">2</span><i class="eh-step-icon fas fa-users-cog" aria-hidden="true"></i><span class="eh-step-label">Assign Entra group</span><span class="eh-step-role">Administrator</span></a></li>
-  <li><a href="#3-prepare-group-settings"><span class="eh-step-num">3</span><i class="eh-step-icon fas fa-sliders-h" aria-hidden="true"></i><span class="eh-step-label">Prepare group settings</span><span class="eh-step-role">Administrator</span></a></li>
-  <li><a href="#4-test-and-publish-request-cards"><span class="eh-step-num">4</span><i class="eh-step-icon fas fa-id-card" aria-hidden="true"></i><span class="eh-step-label">Test and publish cards</span><span class="eh-step-role">Administrator</span></a></li>
-  <li class="eh-step-requestor"><a href="#5-start-and-follow-a-request"><span class="eh-step-num">5</span><i class="eh-step-icon fas fa-paper-plane" aria-hidden="true"></i><span class="eh-step-label">Start and follow a request</span><span class="eh-step-role">Requestor</span></a></li>
+  <li><a href="#step-1"><span class="eh-step-num">1</span><i class="eh-step-icon fas fa-project-diagram" aria-hidden="true"></i><span class="eh-step-label">Design workflow</span><span class="eh-step-role">Administrator</span></a></li>
+  <li><a href="#step-2"><span class="eh-step-num">2</span><i class="eh-step-icon fas fa-users-cog" aria-hidden="true"></i><span class="eh-step-label">Assign Entra group</span><span class="eh-step-role">Administrator</span></a></li>
+  <li><a href="#step-3"><span class="eh-step-num">3</span><i class="eh-step-icon fas fa-sliders-h" aria-hidden="true"></i><span class="eh-step-label">Prepare group settings</span><span class="eh-step-role">Administrator</span></a></li>
+  <li><a href="#step-4"><span class="eh-step-num">4</span><i class="eh-step-icon fas fa-id-card" aria-hidden="true"></i><span class="eh-step-label">Test and publish cards</span><span class="eh-step-role">Administrator</span></a></li>
+  <li class="eh-step-requestor"><a href="#step-5"><span class="eh-step-num">5</span><i class="eh-step-icon fas fa-paper-plane" aria-hidden="true"></i><span class="eh-step-label">Start and follow a request</span><span class="eh-step-role">Requestor</span></a></li>
 </ol>
 {:/nomarkdown}
 
 ## The Administrator journey
 
-<div class="eh-guide-step" markdown="1">
+<div id="step-1" class="eh-guide-step" markdown="1">
 
 ### 1. Design a workflow for the environment
 
@@ -60,7 +60,7 @@ _Select and configure building blocks. Available steps depend on the implementat
 
 </div>
 
-<div class="eh-guide-step" markdown="1">
+<div id="step-2" class="eh-guide-step" markdown="1">
 
 ### 2. Assign an Entra group as EnrolHub365 enabled group
 
@@ -97,7 +97,7 @@ The setup images rotate automatically; select an image to continue manually, or 
 
 </div>
 
-<div class="eh-guide-step" markdown="1">
+<div id="step-3" class="eh-guide-step" markdown="1">
 
 ### 3. Prepare group settings
 
@@ -107,7 +107,7 @@ Add job profiles when people in the same group need different configured options
 
 </div>
 
-<div class="eh-guide-step" markdown="1">
+<div id="step-4" class="eh-guide-step" markdown="1">
 
 ### 4. Test and publish request cards
 
@@ -125,7 +125,7 @@ For another enroll group, repeat the group setup, review its settings and assign
 
 ## The Requestor journey
 
-<div class="eh-guide-step" markdown="1">
+<div id="step-5" class="eh-guide-step" markdown="1">
 
 ### 5. Start and follow a request
 
