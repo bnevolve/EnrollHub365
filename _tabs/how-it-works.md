@@ -9,21 +9,64 @@ hero_image: /assets/img/enrollhub365/cloud-network.jpg
 
 <div class="eh-guide" markdown="1">
 
-<div class="eh-guide-intro" markdown="1">
 
-**From setup to self-service**
 
-Administrators connect an eligible Microsoft Entra group, prepare a reusable workflow and publish request cards. Requestors use the cards available to them, while administrators monitor progress and verify the outcome.
+## From setup to self-service
 
-</div>
+{::nomarkdown}
+<ol class="eh-steps-overview" aria-label="Overview of all steps">
+  <li><a href="#step-1"><span class="eh-step-num">1</span><i class="eh-step-icon fas fa-project-diagram" aria-hidden="true"></i><span class="eh-step-label">Design workflow</span><span class="eh-step-role">Administrator</span></a></li>
+  <li><a href="#step-2"><span class="eh-step-num">2</span><i class="eh-step-icon fas fa-users-cog" aria-hidden="true"></i><span class="eh-step-label">Assign Entra group</span><span class="eh-step-role">Administrator</span></a></li>
+  <li><a href="#step-3"><span class="eh-step-num">3</span><i class="eh-step-icon fas fa-sliders-h" aria-hidden="true"></i><span class="eh-step-label">Prepare group settings</span><span class="eh-step-role">Administrator</span></a></li>
+  <li><a href="#step-4"><span class="eh-step-num">4</span><i class="eh-step-icon fas fa-id-card" aria-hidden="true"></i><span class="eh-step-label">Test and publish cards</span><span class="eh-step-role">Administrator</span></a></li>
+  <li class="eh-step-requestor"><a href="#step-5"><span class="eh-step-num">5</span><i class="eh-step-icon fas fa-paper-plane" aria-hidden="true"></i><span class="eh-step-label">Start and follow a request</span><span class="eh-step-role">Requestor</span></a></li>
+</ol>
+{:/nomarkdown}
 
-## Administrator journey
+## The Administrator journey
 
 <div class="eh-guide-step" markdown="1">
 
-### 1. Connect an enroll group
+### 1. Design a workflow for the environment
+
+In the **Workflow Designer**, create a workflow for each supported environment as needed. Combine reusable building blocks, such as approval, licence checks, group membership and notifications. Configure the generic nodes, their settings, timing and dependencies for the intended process.
+{: #step-1 tabindex="-1" }
+
+<fieldset class="eh-workflow-switch" markdown="1">
+<legend>Workflow views</legend>
+{::nomarkdown}
+<input type="radio" name="workflow-view" id="workflow-overview" checked>
+<label for="workflow-overview">Workflow overview</label>
+<input type="radio" name="workflow-view" id="workflow-blocks">
+<label for="workflow-blocks">Building blocks</label>
+{:/nomarkdown}
+
+<div class="eh-workflow-views" markdown="1">
+
+<div class="eh-workflow-overview" markdown="1">
+
+![Workflow Designer overview showing connected approval, user, job profile, provisioning, check and notification steps.](/assets/img/enrollhub365/how-workflow-designer.png){: .normal .eh-guide-image }
+_An example workflow. A notification or completed step does not verify the outcome in the target service._
+
+</div>
+
+<div class="eh-workflow-blocks" markdown="1">
+
+![Workflow Designer menu showing reusable workflow building blocks.](/assets/img/enrollhub365/how-building-blocks.png){: .normal .eh-guide-image }
+_Select and configure building blocks. Available steps depend on the implementation and configuration._
+
+</div>
+</div>
+</fieldset>
+
+</div>
+
+<div class="eh-guide-step" markdown="1">
+
+### 2. Assign an Entra group as EnrolHub365 enabled group
 
 In **AdminEnroll365**, select **New Enroll Group** and search for an eligible existing Microsoft Entra group. Choose the supported environment types, select the users for the wizard's **Select Admins** step, then review and confirm the result.
+{: #step-2 tabindex="-1" }
 
 The creation process adds the selected group to the configured Enroll365 administrative unit and adds the selected users as group owners. The requestor home describes access for owners of enrolled groups; confirm that the intended requestors can see their cards. These group owners are not automatically the same as application administrators.
 
@@ -58,44 +101,10 @@ The setup images rotate automatically; select an image to continue manually, or 
 
 <div class="eh-guide-step" markdown="1">
 
-### 2. Design a workflow for the environment
-
-In the **Workflow Designer**, create a workflow for each supported environment as needed. Combine reusable building blocks, such as approval, licence checks, group membership and notifications. Configure the generic nodes, their settings, timing and dependencies for the intended process.
-
-<fieldset class="eh-workflow-switch" markdown="1">
-<legend>Workflow views</legend>
-{::nomarkdown}
-<input type="radio" name="workflow-view" id="workflow-overview" checked>
-<label for="workflow-overview">Workflow overview</label>
-<input type="radio" name="workflow-view" id="workflow-blocks">
-<label for="workflow-blocks">Building blocks</label>
-{:/nomarkdown}
-
-<div class="eh-workflow-views" markdown="1">
-
-<div class="eh-workflow-overview" markdown="1">
-
-![Workflow Designer overview showing connected approval, user, job profile, provisioning, check and notification steps.](/assets/img/enrollhub365/how-workflow-designer.png){: .normal .eh-guide-image }
-_An example workflow. A notification or completed step does not verify the outcome in the target service._
-
-</div>
-
-<div class="eh-workflow-blocks" markdown="1">
-
-![Workflow Designer menu showing reusable workflow building blocks.](/assets/img/enrollhub365/how-building-blocks.png){: .normal .eh-guide-image }
-_Select and configure building blocks. Available steps depend on the implementation and configuration._
-
-</div>
-</div>
-</fieldset>
-
-</div>
-
-<div class="eh-guide-step" markdown="1">
-
 ### 3. Prepare group settings
 
 Use **Settings Sync** to identify workflow settings and assign the needed settings to one or more compatible enroll groups. Review the proposed assignments before applying them, then configure group-specific values, such as the person responsible for approvals.
+{: #step-3 tabindex="-1" }
 
 Add job profiles when people in the same group need different configured options, such as a Cloud PC size or licence. Profile availability depends on the selected workflow and request card.
 
@@ -106,27 +115,26 @@ Add job profiles when people in the same group need different configured options
 ### 4. Test and publish request cards
 
 Test the workflow with the target group's settings, including approval and failure paths. After a successful test, create a **request card** for each group that needs it. Select the environment and a compatible workflow or, where configured, a job-profile workflow; add relevant job profiles.
+{: #step-4 tabindex="-1" }
 
 ![Request card settings showing environment type and workflow selection.](/assets/img/enrollhub365/how-card-settings.png){: .normal .eh-guide-image }
 _Administrator: configure the request card for the intended environment and workflow._
 
-</div>
-
-<div class="eh-guide-step" markdown="1">
-
-### 5. Reuse and maintain
+#### 4.1 Reuse and maintain
 
 For another enroll group, repeat the group setup, review its settings and assign a compatible reusable workflow through a request card. Workflow templates can be maintained centrally; check group-specific settings and retest affected scenarios after changes.
 
 </div>
 
-## Requestor journey
+
+## The Requestor journey
 
 <div class="eh-guide-step" markdown="1">
 
-### 6. Start and follow a request
+### 5. Start and follow a request
 
 In **RequestorEnroll365**, a requestor opens an available card, selects a group if prompted and starts a request. Depending on the card and group settings, they select a user and job profile, schedule access and supply any required details.
+{: #step-5 tabindex="-1" }
 
 The images rotate automatically between the request cards and the request form; select an image to switch manually, or hover over it to pause.
 

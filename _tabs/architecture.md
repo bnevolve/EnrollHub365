@@ -15,11 +15,10 @@ Requests move from the requestor portal to configured workflows in Deploy365. Ad
 
 ### Core application technology
 
-- **RequestorEnroll365:** C# / .NET 8 Blazor WebAssembly browser app for submitting and tracking requests.
-- **AdminEnroll365:** C# / .NET 8 Blazor WebAssembly browser app for configuring and monitoring workflows and requests.
-- **Deploy365:** C# / .NET 8 Azure Functions v4 isolated-worker app for running configured steps and coordinating integrations.
-
-These types reflect the reviewed source snapshot, not a guarantee of any particular deployment. The project files for [RequestorEnroll365](https://github.com/bnevolve/Deploy365/blob/f5ed4c6ec38f6dfa023a80c2f77e4b46d7c628ca/RequestorEnroll365/RequestorEnroll365.csproj), [AdminEnroll365](https://github.com/bnevolve/Deploy365/blob/f5ed4c6ec38f6dfa023a80c2f77e4b46d7c628ca/AdminEnroll365/AdminEnroll365.csproj), and [Deploy365](https://github.com/bnevolve/Deploy365/blob/f5ed4c6ec38f6dfa023a80c2f77e4b46d7c628ca/Deploy365.csproj) require access to the private repository.
+- **RequestorEnroll365:** C# / Blazor WebAssembly browser app for submitting and tracking requests.
+- **AdminEnroll365:** C# / Blazor WebAssembly browser app for configuring and monitoring workflows and requests.
+- **Deploy365:** C# / Azure Functions v4 isolated-worker app for running configured steps and coordinating integrations.
+ 
 
 ### Architecture overview
 
@@ -40,7 +39,7 @@ The overview uses the project presentation's cloud illustration as a visual base
 - Both portals connect to **Deploy365**, the Azure Function App. Approvers connect to it through one-time approval links.
 - **Azure Key Vault** supplies secrets to Deploy365.
 - Deploy365 connects to **Azure storage** for requests, settings and audit records; **Microsoft Graph** for Entra ID, Intune and licences; and configured **Azure resources and integrations**, including Windows 365, Azure Virtual Desktop, ARM, Logic Apps and pipelines.
-- Deploy365 sends **in-app and email notifications**. Email requires Azure Communication Services to be configured.
+- Deploy365 sends **in-app, teams, push and email notifications**. Email and push messages requires Azure Communication Services to be configured.
 
 | Component | Role |
 | --- | --- |
@@ -57,7 +56,7 @@ A shared workflow can be reused with group-specific settings. For a service prov
 
 ## Administrator infographic
 
-The following marketing illustration summarises the three applications, the request-to-verification journey and reusable workflow building blocks. It is an illustrative overview, not an implementation diagram or a production-readiness guarantee.
+The following illustration summarises the three applications, the request-to-verification journey and reusable workflow building blocks. It is an illustrative overview, not an implementation diagram or a production-readiness guarantee.
 
 [Open the full-size administrator infographic]({{ '/assets/img/enrollhub365/administrator-overview.png' | relative_url }})
 
@@ -67,7 +66,7 @@ The illustration shows a shared workflow linked to request cards or job profiles
 
 ## Security and operations
 
-The design uses Microsoft Entra ID, role-based access per enroll group, one-time approval tokens, Azure Key Vault and timestamped audit records. In-app notifications are available; email requires Azure Communication Services to be configured. Teams and push notifications are not fully implemented.
+The design uses Microsoft Entra ID, role-based access per enroll group, one-time approval tokens, Azure Key Vault and timestamped audit records. In-app notifications are available; email and push requires Azure Communication Services to be configured.
 
 The solution runs on demand in an Azure subscription. Complete a security and operational review before production; these controls do not replace your organisation's assessment.
 
