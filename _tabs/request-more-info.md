@@ -1,6 +1,6 @@
 ---
 title: Request more info
-description: Choose a request form or prepare an email for more information about EnrollHub365.
+description: Choose a request form or start a GitHub discussion for more information about EnrollHub365.
 icon: fas fa-envelope
 order: 4
 permalink: /request-more-info/
@@ -11,28 +11,35 @@ hero_image: /assets/img/enrollhub365/cloud-network.jpg
 
 Choose a request form. Access depends on the form owner's Microsoft Forms settings.
 
-- [Request for information]({{ '/request-more-info/form-1/' | relative_url }})
-- [Participating for test and/or pilot]({{ '/request-more-info/form-2/' | relative_url }})
+When you need further information to investigate the possibilities of EnrollHub365 for your Organization use:- [Request for information]({{ '/request-more-info/form-1/' | relative_url }})  
 
-## Prepare an email draft
+When you are interested to join us in the testing phase or want to be participate as a Pilot Organization use:  [Participating for test and/or pilot]({{ '/request-more-info/form-2/' | relative_url }})
 
-Complete the form to open a draft in your email app. **No recipient is configured yet:** you must add a confirmed recipient and send the email yourself. This website does not send or store your request.
+If you have a GitHub account, use this form to prepare and add a discussion item to the repository for ideas or comments::
 
-<p id="request-info-unavailable">The form requires JavaScript. If it stays disabled, enable JavaScript or check that the page's scripts are available.</p>
+<form id="github-discussion-form" class="eh-contact-form">
+  <fieldset>
+    <label for="discussion-name">Name</label>
+    <input id="discussion-name" name="name" type="text" autocomplete="name" required>
 
-<form id="request-info-form" class="eh-contact-form">
-  <fieldset disabled>
-    <label for="request-name">Name</label>
-    <input id="request-name" name="name" type="text" autocomplete="name" maxlength="100" required>
+    <label for="discussion-email">Email</label>
+    <input id="discussion-email" name="email" type="email" autocomplete="email" required>
 
-    <label for="request-email">Email address</label>
-    <input id="request-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+    <label for="discussion-organization">Organization</label>
+    <input id="discussion-organization" name="organization" type="text" autocomplete="organization">
 
-    <label for="request-message">What would you like to know?</label>
-    <textarea id="request-message" name="message" rows="7" maxlength="1500" required></textarea>
+    <label for="discussion-subject">Subject</label>
+    <input id="discussion-subject" name="subject" type="text" maxlength="150" required>
 
-    <button type="submit">Open email draft</button>
+    <label for="discussion-message">Message</label>
+    <textarea id="discussion-message" name="message" rows="8" required></textarea>
+
+    <button type="submit">Continue to GitHub Discussion</button>
   </fieldset>
 </form>
+<noscript>
+  <p><a href="https://github.com/bnevolve/EnrollHub365/discussions/new" target="_blank" rel="noopener noreferrer">Open GitHub Discussions</a></p>
+</noscript>
+<script defer src="{{ '/assets/js/github-discussion.js' | relative_url }}"></script>
 
-<script defer src="{{ '/assets/js/request-info.js' | relative_url }}"></script>
+## 
