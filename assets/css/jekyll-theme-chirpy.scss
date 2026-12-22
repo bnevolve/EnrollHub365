@@ -372,17 +372,20 @@
 
 .eh-steps-overview {
   margin: 1.5rem 0;
-  padding: 0;
+  padding: 0 0 .5rem;
   list-style: none;
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
-  gap: 1rem;
+  display: flex;
+  gap: clamp(.35rem, 1vw, .75rem);
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
   counter-reset: none;
 
   li {
+    flex: 1 0 7.5rem;
     position: relative;
     margin: 0;
     padding: 0;
+    scroll-snap-align: start;
   }
 
   a {

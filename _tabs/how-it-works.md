@@ -62,7 +62,7 @@ _Select and configure building blocks. Available steps depend on the implementat
 
 <div class="eh-guide-step" markdown="1">
 
-### 2. Assign an Entra group as enroll enabled group
+### 2. Assign an Entra group as EnrolHub365 enabled group
 
 In **AdminEnroll365**, select **New Enroll Group** and search for an eligible existing Microsoft Entra group. Choose the supported environment types, select the users for the wizard's **Select Admins** step, then review and confirm the result.
 
