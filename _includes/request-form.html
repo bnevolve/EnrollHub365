@@ -1,0 +1,10 @@
+{% assign form = site.data.request_forms[include.key] %}
+<div class="eh-microsoft-form"
+     data-embed-url="{{ form.embed_url | default: '' | escape }}"
+     data-share-url="{{ form.share_url | default: '' | escape }}">
+  <p class="eh-form-status" role="status">Checking form configuration...</p>
+  <p><a class="eh-form-link" hidden target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">Open {{ include.title | escape }} in Microsoft Forms</a></p>
+  <iframe class="eh-form-frame" title="{{ include.title | escape }} - Microsoft Forms" loading="lazy" referrerpolicy="no-referrer" hidden></iframe>
+  <noscript><p>JavaScript is required to display the configured form and its direct link.</p></noscript>
+</div>
+<script defer src="{{ '/assets/js/microsoft-form.js' | relative_url }}"></script>

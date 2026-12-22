@@ -1,13 +1,20 @@
 ---
 title: Request more info
-description: Prepare an email request for more information about EnrollHub365.
+description: Choose a request form or prepare an email for more information about EnrollHub365.
 icon: fas fa-envelope
 order: 4
 permalink: /request-more-info/
 hero_image: /assets/img/enrollhub365/cloud-network.jpg
 ---
 
-## Request more information
+## Microsoft Forms requests
+
+Choose a request form. Access depends on the form owner's Microsoft Forms settings.
+
+- [Request for information]({{ '/request-more-info/form-1/' | relative_url }})
+- [Participating for test and/or pilot]({{ '/request-more-info/form-2/' | relative_url }})
+
+## Prepare an email draft
 
 Complete the form to open a draft in your email app. **No recipient is configured yet:** you must add a confirmed recipient and send the email yourself. This website does not send or store your request.
 

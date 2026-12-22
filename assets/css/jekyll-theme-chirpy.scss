@@ -508,6 +508,18 @@
   height: auto;
 }
 
+.eh-form-frame {
+  display: block;
+  width: 100%;
+  min-height: 42rem;
+  border: 1px solid #d5e4ef;
+  border-radius: .65rem;
+}
+
+.eh-form-frame[hidden] {
+  display: none;
+}
+
 .eh-contact-form fieldset {
   display: grid;
   gap: .5rem;
