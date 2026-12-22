@@ -371,6 +371,16 @@
   margin-top: 0;
 }
 
+.eh-guide-step p[id^="step-"] {
+  scroll-margin-top: 5rem;
+
+  &:focus {
+    outline: 2px solid #0875be;
+    outline-offset: .25rem;
+    border-radius: .2rem;
+  }
+}
+
 .eh-steps-overview {
   margin: 1.5rem 0;
   padding: 0 0 .5rem;

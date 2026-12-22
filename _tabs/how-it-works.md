@@ -25,11 +25,12 @@ hero_image: /assets/img/enrollhub365/cloud-network.jpg
 
 ## The Administrator journey
 
-<div id="step-1" class="eh-guide-step" markdown="1">
+<div class="eh-guide-step" markdown="1">
 
 ### 1. Design a workflow for the environment
 
 In the **Workflow Designer**, create a workflow for each supported environment as needed. Combine reusable building blocks, such as approval, licence checks, group membership and notifications. Configure the generic nodes, their settings, timing and dependencies for the intended process.
+{: #step-1 tabindex="-1" }
 
 <fieldset class="eh-workflow-switch" markdown="1">
 <legend>Workflow views</legend>
@@ -60,11 +61,12 @@ _Select and configure building blocks. Available steps depend on the implementat
 
 </div>
 
-<div id="step-2" class="eh-guide-step" markdown="1">
+<div class="eh-guide-step" markdown="1">
 
 ### 2. Assign an Entra group as EnrolHub365 enabled group
 
 In **AdminEnroll365**, select **New Enroll Group** and search for an eligible existing Microsoft Entra group. Choose the supported environment types, select the users for the wizard's **Select Admins** step, then review and confirm the result.
+{: #step-2 tabindex="-1" }
 
 The creation process adds the selected group to the configured Enroll365 administrative unit and adds the selected users as group owners. The requestor home describes access for owners of enrolled groups; confirm that the intended requestors can see their cards. These group owners are not automatically the same as application administrators.
 
@@ -97,21 +99,23 @@ The setup images rotate automatically; select an image to continue manually, or 
 
 </div>
 
-<div id="step-3" class="eh-guide-step" markdown="1">
+<div class="eh-guide-step" markdown="1">
 
 ### 3. Prepare group settings
 
 Use **Settings Sync** to identify workflow settings and assign the needed settings to one or more compatible enroll groups. Review the proposed assignments before applying them, then configure group-specific values, such as the person responsible for approvals.
+{: #step-3 tabindex="-1" }
 
 Add job profiles when people in the same group need different configured options, such as a Cloud PC size or licence. Profile availability depends on the selected workflow and request card.
 
 </div>
 
-<div id="step-4" class="eh-guide-step" markdown="1">
+<div class="eh-guide-step" markdown="1">
 
 ### 4. Test and publish request cards
 
 Test the workflow with the target group's settings, including approval and failure paths. After a successful test, create a **request card** for each group that needs it. Select the environment and a compatible workflow or, where configured, a job-profile workflow; add relevant job profiles.
+{: #step-4 tabindex="-1" }
 
 ![Request card settings showing environment type and workflow selection.](/assets/img/enrollhub365/how-card-settings.png){: .normal .eh-guide-image }
 _Administrator: configure the request card for the intended environment and workflow._
@@ -125,11 +129,12 @@ For another enroll group, repeat the group setup, review its settings and assign
 
 ## The Requestor journey
 
-<div id="step-5" class="eh-guide-step" markdown="1">
+<div class="eh-guide-step" markdown="1">
 
 ### 5. Start and follow a request
 
 In **RequestorEnroll365**, a requestor opens an available card, selects a group if prompted and starts a request. Depending on the card and group settings, they select a user and job profile, schedule access and supply any required details.
+{: #step-5 tabindex="-1" }
 
 The images rotate automatically between the request cards and the request form; select an image to switch manually, or hover over it to pause.
 
