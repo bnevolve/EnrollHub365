@@ -16,7 +16,7 @@ The presentations describe illustrative workflows. Confirm configuration, licens
 
 Infographics are also available to illustrate the solution and its workflows:
 
-- [LiveCycle infographic (PNG)]({{ '/Marketing/InfoGRaphicEng2.png' | relative_url }})
+- [LiveCycle infographic (PNG)]({{ '/Marketing/InfoGraphicEng3.png' | relative_url }})
 - [LiveCycle infographic Dutch (PNG)]({{ '/Marketing/InfoGraphicDutch.png' | relative_url }})
 - [Administrator infographic (PNG)]({{ '/Marketing/INfoGraphicAdmin.png' | relative_url }})
 - [Request and monitor infographic (PNG)]({{ '/Marketing/InfoGraphicRequest.png' | relative_url }})
