@@ -39,7 +39,7 @@ EnrollHub365 brings Windows 365 Cloud PC and Azure Virtual Desktop enrollment in
 
 ## A bridge between business and ICT
 
-Cloud workplaces can support employees, contractors and project teams, but requests spread across emails and tickets create manual work and uncertainty. We started with a question: what if the people who know who needs a workplace could request and track one, while ICT manages the process?
+Cloud workplaces can support employees,temporary contractors and project teams, but requests spread across emails and tickets create manual work and uncertainty. We started with a question: what if the people who know who needs a workplace could request and track one, while ICT manages the process?
 
 <div class="eh-bridge" aria-label="Business requests are coordinated by EnrollHub365 under ICT governance">
 <span>Business</span><span aria-hidden="true">→</span><span>EnrollHub365</span><span aria-hidden="true">→</span><span>ICT governance</span>
@@ -51,7 +51,7 @@ Cloud workplaces can support employees, contractors and project teams, but reque
 
 ## From request to verified outcome
 
-HR and managers use **RequestorEnroll365** to submit and track requests. ICT uses **AdminEnroll365** to configure request cards, approvals and reusable workflows. **Deploy365**, an Azure Functions backend, runs the configured steps.
+HR and managers use **RequestorEnroll365** to submit and track requests. ICT uses **AdminEnroll365** to configure request cards and reusable workflows with approvals and provisioning checks. **Deploy365**, an Azure Functions backend, runs the configured steps controlled by a scheduler.
 
 <ol class="eh-steps">
 <li>Request</li><li>Resolve</li><li>Run</li><li>Monitor</li><li>Verify</li>
