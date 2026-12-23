@@ -10,7 +10,7 @@ The landing page is `index.md`; published navigation pages live in `_tabs`. Give
 
 ### Microsoft Forms request pages
 
-The Request more info page links to two separate pages, **Request for information** and **Participating for test and/or pilot**. Their Microsoft Forms URLs are configured in `_data/request_forms.yml` as `form_1` and `form_2`. The existing email-draft option remains separate and does not send or store a request.
+The Request more info page links to two separate pages, **Request for information** and **Participating for test and/or pilot**. Their Microsoft Forms URLs are configured in `_data/request_forms.yml` as `form_1` and `form_2`.
 
 1. In Microsoft Forms, open each form and select **Collect responses**. Choose the intended audience; **Anyone can respond** allows external responses if permitted by your organization's settings. Restricted organization-only forms require eligible users to sign in. Consult [Microsoft's sharing instructions](https://support.microsoft.com/en-us/forms/send-a-form-and-collect-responses).
 2. Select **Embed**, copy its code and take only the iframe `src` URL for `embed_url`. Also copy the unshortened response link for `share_url`. Do not paste the iframe HTML. Avoid a shortened link if its host is not supported.
@@ -25,6 +25,12 @@ bundle exec jekyll build --baseurl= --destination "$env:TEMP\enrollhub365-root"
 ```
 
 Do not add private form-management or edit links. If a form link requires a different Microsoft host, verify the host and update the allowlist and tests before publishing.
+
+### GitHub community discussion
+
+The Request more info page embeds [Giscus](https://giscus.app/) for one shared public discussion in the repository's existing **General** category. The fixed term `EnrollHub365 website discussion` keeps the mapping stable across local and deployed base URLs. If no matching discussion exists, Giscus creates one when the first visitor comments or reacts. The embed is not a list of discussions; GitHub links on the page allow visitors to browse or start separate topics.
+
+The repository is public and Discussions is enabled. The [Giscus GitHub App](https://github.com/apps/giscus) must be installed with access to `bnevolve/EnrollHub365`. Visitors must sign in to GitHub and authorize Giscus to comment. Comments are public and must not contain personal or confidential information. Review the exact site changes before any authorized deployment; do not submit test comments unless the repository owner approves.
 
 ### API reference publishing
 
@@ -83,5 +89,3 @@ The product infographic is the complete `Marketing/Designer (18).png`; its platf
 The Project page's `workflow-overview.png` is the supplied five-step conceptual workflow illustration.
 
 The How it Works page uses supplied screenshots, including crops and neutral example text in the enrollment and requestor images. Recheck privacy and displayed capabilities before replacing them.
-
-**TODO:** Obtain and verify a repository-owner email address. The request form currently opens an unaddressed draft in the visitor's email client; the visitor must add a recipient and send it. GitHub Pages does not deliver or store the form submission. Do not add a recipient until it has been confirmed.
