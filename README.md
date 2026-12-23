@@ -28,7 +28,7 @@ Do not add private form-management or edit links. If a form link requires a diff
 
 ### GitHub community discussion
 
-The Request more info page embeds [Giscus](https://giscus.app/) for one shared public discussion in the repository's existing **General** category. The fixed term `EnrollHub365 website discussion` keeps the mapping stable across local and deployed base URLs. If no matching discussion exists, Giscus creates one when the first visitor comments or reacts. The embed is not a list of discussions; GitHub links on the page allow visitors to browse or start separate topics.
+The Community page embeds [Giscus](https://giscus.app/) for one shared public discussion in the repository's existing **General** category. The fixed term `EnrollHub365 website discussion` keeps the mapping stable across local and deployed base URLs. If no matching discussion exists, Giscus creates one when the first visitor comments or reacts. The embed is not a list of discussions; GitHub links on the page allow visitors to browse or start separate topics.
 
 The repository is public and Discussions is enabled. The [Giscus GitHub App](https://github.com/apps/giscus) must be installed with access to `bnevolve/EnrollHub365`. Visitors must sign in to GitHub and authorize Giscus to comment. Comments are public and must not contain personal or confidential information. Review the exact site changes before any authorized deployment; do not submit test comments unless the repository owner approves.
 
