@@ -66,7 +66,7 @@ exclude:
   - EnrollHub365_Introduction.pdf
   - EnrollHub365_solution_Intro.pdf
 giscus:
-enabled: true
+  enabled: true
   repo: "bnevolve/EnrollHub36"
   repo_id: "R_kgDORwMWcQ"
   category: "Ideas"
