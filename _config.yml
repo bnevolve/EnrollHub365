@@ -65,3 +65,13 @@ exclude:
   - Logos
   - EnrollHub365_Introduction.pdf
   - EnrollHub365_solution_Intro.pdf
+giscus:
+  enabled: true
+  repo: "bnevolve/EnrollHub36"
+  repo_id: "R_kgDORwMWcQ"
+  category: "Ideas"
+  category_id: "DIC_kwDORwMWcc4C5Ooy"
+  mapping: "pathname"
+  theme: "preferred_color_scheme"
+  lang: "en"
+  crossorigin: "anonymous"

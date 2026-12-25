@@ -1,31 +1,16 @@
 ---
 title: Request more info
-description: Prepare an email request for more information about EnrollHub365.
+description: Choose a request form.
 icon: fas fa-envelope
 order: 4
 permalink: /request-more-info/
 hero_image: /assets/img/enrollhub365/cloud-network.jpg
 ---
 
-## Request more information
+## Information requests
 
-Complete the form to open a draft in your email app. **No recipient is configured yet:** you must add a confirmed recipient and send the email yourself. This website does not send or store your request.
+Choose a request form. The **Requests are private** and stored only in the Nevolve Microsoft365 environment.
 
-<p id="request-info-unavailable">The form requires JavaScript. If it stays disabled, enable JavaScript or check that the page's scripts are available.</p>
+When you need further information to investigate the possibilities of EnrollHub365 for your Organization use:  [Request for information]({{ '/request-more-info/form-1/' | relative_url }})  
 
-<form id="request-info-form" class="eh-contact-form">
-  <fieldset disabled>
-    <label for="request-name">Name</label>
-    <input id="request-name" name="name" type="text" autocomplete="name" maxlength="100" required>
-
-    <label for="request-email">Email address</label>
-    <input id="request-email" name="email" type="email" autocomplete="email" maxlength="254" required>
-
-    <label for="request-message">What would you like to know?</label>
-    <textarea id="request-message" name="message" rows="7" maxlength="1500" required></textarea>
-
-    <button type="submit">Open email draft</button>
-  </fieldset>
-</form>
-
-<script defer src="{{ '/assets/js/request-info.js' | relative_url }}"></script>
+When you are interested to join us in the testing phase or want to participate as a Pilot Organization use:  [Participating for test and/or pilot]({{ '/request-more-info/form-2/' | relative_url }})
