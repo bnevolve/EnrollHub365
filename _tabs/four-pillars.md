@@ -2,7 +2,7 @@
 title: Four Pillars
 description: How EnrollHub365 workflows, job profiles, settings and request cards work together to govern cloud workplace requests.
 icon: fas fa-cubes
-order: 1.25
+order: 1.75
 permalink: /four-pillars/
 hero_image: /assets/img/enrollhub365/cloud-network.jpg
 ---
@@ -112,3 +112,5 @@ The workflow uses the card, settings and selected job profile during provisionin
 
 > The availability and outcome of automation depend on the deployed solution, permissions, licences and workflow configuration. Verify provisioning, revocation and licence changes in the target Microsoft service.
 {: .prompt-warning }
+
+[Continue to The Project]({{ '/Project/' | relative_url }})

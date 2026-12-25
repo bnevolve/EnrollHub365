@@ -2,7 +2,7 @@
 title: Architecture
 description: Microsoft Entra ID, Azure Functions, Microsoft Graph, security and integrations.
 icon: fas fa-diagram-project
-order: 2
+order: 1.25
 permalink: /architecture/
 hero_image: /assets/img/enrollhub365/architecture-illustration.jpg
 ---

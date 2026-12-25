@@ -160,7 +160,12 @@ Requestors can follow their requests; administrators can inspect the workflow's 
 > Review permissions, licensing, security and operations before production. Capabilities and outcomes depend on the deployed version and tenant configuration.
 {: .prompt-warning }
 
-[Explore the Project]({{ '/Project/' | relative_url }}) · [View architecture]({{ '/architecture/' | relative_url }})
+## The Four Pillars
+
+Workflows, job profiles, group and global settings, and request cards fit together to make the process repeatable and governed. See how these pieces connect in the [Four Pillars]({{ '/four-pillars/' | relative_url }}).
+
+[View architecture]({{ '/architecture/' | relative_url }})
+
 
 </div>
 
