@@ -275,6 +275,123 @@
   gap: clamp(.5rem, 2vw, 1rem);
 }
 
+.eh-pillars-overview ol {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: .65rem;
+  margin: 1.25rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.eh-pillars-overview a {
+  display: flex;
+  min-height: 8.5rem;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: .65rem;
+  padding: .9rem;
+  border: 1px solid #cddfeb;
+  border-radius: .85rem;
+  background: #f8fbff;
+  color: #092d53;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+}
+
+.eh-pillars-overview a:hover {
+  border-color: #0875be;
+  background: #eaf5fd;
+}
+
+.eh-pillars-overview a:focus-visible {
+  outline: 3px solid #0875be;
+  outline-offset: 3px;
+}
+
+.eh-pillars-overview a span {
+  display: grid;
+  width: 2.25rem;
+  height: 2.25rem;
+  place-items: center;
+  border-radius: 50%;
+  background: #07599b;
+  color: #fff;
+}
+
+.eh-pillar-flow,
+.eh-pillar-example {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: stretch;
+  gap: .5rem;
+  margin: 1.5rem 0 .75rem;
+}
+
+.eh-pillar-flow > div,
+.eh-pillar-example > span {
+  display: flex;
+  min-width: 0;
+  min-height: 5.5rem;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: .25rem;
+  padding: .75rem;
+  border: 1px solid #cddfeb;
+  border-radius: .75rem;
+  background: #fff;
+  text-align: center;
+}
+
+.eh-pillar-flow > div span {
+  color: #31556f;
+  font-size: .9rem;
+}
+
+.eh-flow-arrow {
+  display: none;
+}
+
+.eh-flow-description {
+  margin: 0 0 2rem;
+  color: #31556f;
+  text-align: center;
+}
+
+.eh-pillar {
+  margin: 1.25rem 0;
+  scroll-margin-top: 5rem;
+  padding: clamp(1.15rem, 3vw, 2rem);
+  border: 1px solid #d5e4ef;
+  border-left: .35rem solid #0875be;
+  border-radius: 1rem;
+  background: #f8fbff;
+}
+
+.eh-pillar:focus {
+  outline: 3px solid #0875be;
+  outline-offset: 3px;
+}
+
+.eh-pillar h3 {
+  margin-top: 0;
+  color: #092d53;
+}
+
+.eh-pillar-example {
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr);
+  padding: 1rem;
+  border-radius: 1rem;
+  background: #eef6fc;
+}
+
+.eh-pillar-example > span:not([aria-hidden]) {
+  min-height: 6.5rem;
+}
+
 .eh-card {
   min-width: 0;
   margin: 0;
@@ -709,5 +826,22 @@
 
   .eh-steps {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .eh-pillars-overview ol,
+  .eh-pillar-flow {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .eh-pillars-overview a {
+    min-height: 7.5rem;
+  }
+
+  .eh-pillar-example {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .eh-pillar-example > span[aria-hidden] {
+    display: none;
   }
 }
