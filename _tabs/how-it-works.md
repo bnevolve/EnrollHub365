@@ -29,7 +29,7 @@ hero_image: /assets/img/enrollhub365/cloud-network.jpg
 
 ### 1. Design a workflow for the environment
 
-In the **Workflow Designer**, create a workflow for each supported environment as needed. Combine reusable building blocks, such as approval, licence checks, group membership and notifications. Configure the generic nodes, their settings, timing and dependencies for the intended process.
+In the **Workflow Designer**, create a new workflow from a predefined workflow for each supported environment as needed. Combine reusable building blocks, such as approval, licence checks, group membership and notifications. Configure the generic nodes, their settings, timing and dependencies for the intended process.
 {: #step-1 tabindex="-1" }
 
 <fieldset class="eh-workflow-switch" markdown="1">
