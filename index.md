@@ -15,7 +15,7 @@ comments: false
 
 **Project development and technical evaluation**
 
-# Developing governed enrollment for Windows 365 and Azure Virtual Desktop
+# <span class="eh-hero-title-nowrap">Developing governed enrollment</span> for Windows 365 and Azure Virtual Desktop
 
 EnrollHub365 is a project in development.
 

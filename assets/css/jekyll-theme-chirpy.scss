@@ -138,6 +138,20 @@
   line-height: 1.15;
 }
 
+@media (min-width: 850px) {
+  .eh-landing .eh-hero {
+    grid-template-columns: minmax(0, 1.6fr) minmax(12rem, .4fr);
+  }
+
+  .eh-hero-title-nowrap {
+    white-space: nowrap;
+  }
+
+  .eh-landing .eh-hero h1 {
+    font-size: clamp(1.5rem, 2.6vw, 2rem);
+  }
+}
+
 .eh-hero-copy p {
   line-height: 1.7;
 }
