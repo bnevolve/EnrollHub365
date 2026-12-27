@@ -153,11 +153,10 @@ The images rotate automatically between the request cards and the request form; 
 {:/nomarkdown}
 </div>
 
-Requestors can follow their requests; administrators can inspect the workflow's progress, errors and notifications. A completed workflow is not proof of licence assignment or workplace readiness: **verify the actual outcome in the target service**.
-
+Requestors can follow their requests; administrators can inspect the workflow's progress, errors and notifications. A completed workflow is not proof of licence assignment or workplace readiness:
 </div>
 
-> Review permissions, licensing, security and operations before production. Capabilities and outcomes depend on the deployed version and tenant configuration.
+> Review permissions, licensing, security and operations before production. Capabilities and outcomes depend on the final deployed version and tenant configuration.
 {: .prompt-warning }
 
 ## The Four Pillars

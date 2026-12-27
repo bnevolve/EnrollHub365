@@ -19,7 +19,7 @@ comments: false
 
 EnrollHub365 is a project in development.
 
-EnrollHub365 brings Windows 365 Cloud PC and Azure Virtual Desktop enrollment into a governed self-service process, built on Azure and Microsoft 365. Business teams can request access while ICT retains control of the rules.
+EnrollHub365 brings Windows 365 Cloud PC and Azure Virtual Desktop enrollment into a governed self-service process, built on Azure and Microsoft 365. Business teams can request access while ICT retains control of the rules. ICT can deliver solutions without needed coding expertise or deep technical knowledge of creating individual workspaces for the business teams.
 
 [Review project development]({{ '/developers/' | relative_url }}){: .eh-button } [Explore the architecture]({{ '/architecture/' | relative_url }}){: .eh-text-link }
 

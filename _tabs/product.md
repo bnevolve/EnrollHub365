@@ -44,8 +44,6 @@ Workflow completion alone does not establish that a Cloud PC or Azure Virtual De
 
 _Illustrative marketing material, not an implementation diagram. Depicted platforms and features, including Power Apps, Copilot, Dataverse and SQL, require verification. Day-one readiness, security, compliance and speed are not guaranteed; verify configuration and outcomes in the target environment._
 
-## Pilot before wider adoption
 
-Start with a low-risk scenario, two test groups and named owners. Test successful requests, rejection, missing licences, external failures and timeouts. Verify the actual results in Microsoft Graph and Azure, and measure any time or cost savings in your own environment.
 
 Explore the [architecture]({{ '/architecture/' | relative_url }}) or [download the introductions]({{ '/downloads/' | relative_url }}).
