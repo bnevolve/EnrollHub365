@@ -1,7 +1,7 @@
 ---
 layout: page
 hide_title: true
-description: Governed self-service enrollment for Windows 365 Cloud PCs and Azure Virtual Desktop.
+description: Project development and technical evaluation for Windows 365 and Azure Virtual Desktop enrollment workflows.
 permalink: /
 toc: false
 comments: false
@@ -13,13 +13,15 @@ comments: false
 
 <div class="eh-hero-copy" markdown="1">
 
-**Microsoft Cloud workplaces, coordinated**
+**Project development and technical evaluation**
 
-# Give people the workplace they need
+# Developing governed enrollment for Windows 365 and Azure Virtual Desktop
+
+EnrollHub365 is a project in development.
 
 EnrollHub365 brings Windows 365 Cloud PC and Azure Virtual Desktop enrollment into a governed self-service process, built on Azure and Microsoft 365. Business teams can request access while ICT retains control of the rules.
 
-[Explore the project]({{ '/Project/' | relative_url }}){: .eh-button } [Download the introduction]({{ '/publications/EnrollHub365Introduction.pdf' | relative_url }}){: .eh-text-link }
+[Review project development]({{ '/developers/' | relative_url }}){: .eh-button } [Explore the architecture]({{ '/architecture/' | relative_url }}){: .eh-text-link }
 
 </div>
 <div class="eh-hero-visual" aria-hidden="true">
@@ -37,12 +39,14 @@ EnrollHub365 brings Windows 365 Cloud PC and Azure Virtual Desktop enrollment in
 
 <section markdown="1">
 
-## A bridge between business and ICT
+## The problem being explored
 
-Cloud workplaces can support employees,temporary contractors and project teams, but requests spread across emails and tickets create manual work and uncertainty. We started with a question: what if the people who know who needs a workplace could request and track one, while ICT manages the process?
+Requests for cloud workplaces can involve business teams, ICT and several Microsoft services. The project explores how to coordinate requests and workflows while keeping administrative configuration with ICT.
 
-<div class="eh-bridge" aria-label="Business requests are coordinated by EnrollHub365 under ICT governance">
-<span>Business</span><span aria-hidden="true">→</span><span>EnrollHub365</span><span aria-hidden="true">→</span><span>ICT governance</span>
+EnrollHub365 sits between business requestors and the Microsoft services used to deliver Windows 365 and Azure Virtual Desktop workspaces. Business teams submit and track governed requests; ICT configures the rules and workflows; Deploy365 coordinates configured actions across Microsoft services. It complements, rather than replaces, the underlying Microsoft workspace platforms and services.
+
+<div class="eh-bridge" aria-label="Business requests pass through EnrollHub365 to Microsoft services, with rules configured by ICT">
+<span>Business</span><span aria-hidden="true">→</span><span>EnrollHub365</span><span aria-hidden="true">→</span><span>Microsoft services</span>
 </div>
 
 </section>
@@ -63,37 +67,37 @@ Steps can include scheduling, licence checks and notifications. A completed work
 
 <section markdown="1">
 
-## Benefits for the people involved
+## Questions for evaluation
 
 <div class="eh-cards" markdown="1">
 
 <div class="eh-card" markdown="1">
 <i class="fas fa-user-group" aria-hidden="true"></i>
 
-**Business teams** can request, schedule and follow access without relying on email chains.
+**Process:** Which requests, approvals and ownership responsibilities should a workflow cover?
 </div>
 
 <div class="eh-card" markdown="1">
 <i class="fas fa-sliders" aria-hidden="true"></i>
 
-**ICT teams** can assign Entra groups for request fulfillment, reuse workflows, manage approvals and monitor requests.
+**Configuration:** Which group settings, workflows and integrations are available in the deployed version?
 </div>
 
 <div class="eh-card" markdown="1">
 <i class="fas fa-shield-halved" aria-hidden="true"></i>
 
-**Management and compliance** gain visibility through configured controls and an audit trail.
+**Governance:** Do configured permissions, approvals and records meet your organisation's requirements?
 </div>
 
 <div class="eh-card" markdown="1">
 <i class="fas fa-building" aria-hidden="true"></i>
 
-**Service providers** can explore repeatable customer-specific processes deployed per customer subscription.
+**Operations:** How will failures, licensing and actual workplace readiness be checked?
 </div>
 
 </div>
 
-Potential savings and faster delivery depend on configuration; measure them in a pilot.
+Capabilities and outcomes depend on the deployed version and configuration. Measure potential savings in a pilot.
 
 </section>
 
@@ -101,7 +105,7 @@ Potential savings and faster delivery depend on configuration; measure them in a
 
 <div class="eh-trust-copy" markdown="1">
 
-## Built for your Microsoft environment
+## Review the technical design
 
 The portals and Azure Functions engine work with Microsoft Entra ID, Microsoft Graph and Azure services. Role-based access, approvals, Key Vault and audit records support governance. Your organisation must perform its own security and operational review before production.
 
@@ -114,11 +118,11 @@ The portals and Azure Functions engine work with Microsoft Entra ID, Microsoft G
 
 <section class="eh-next" markdown="1">
 
-## Start with a controlled pilot
+## Plan an evaluation
 
-Choose a low-risk scenario, name its owners and test success and failure paths. Confirm licences and actual workplace readiness in Microsoft services.
+Review the project status and architecture, then define a low-risk scenario and named owners. Test success and failure paths, licences and actual workplace readiness in Microsoft services.
 
-[Request more info]({{ '/request-more-info/' | relative_url }}) · [Downloads]({{ '/downloads/' | relative_url }})
+[Project development]({{ '/developers/' | relative_url }}) · [How it works]({{ '/how-it-works/' | relative_url }}) · [Downloads]({{ '/downloads/' | relative_url }})
 
 </section>
 

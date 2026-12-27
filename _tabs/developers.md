@@ -1,27 +1,33 @@
 ---
 title: Project Development
-description: Developer resources for EnrollHub365.
+description: Project status, development plans and technical evaluation resources.
 icon: fas fa-code
 order: 2.5
 permalink: /developers/
 hero_image: /assets/img/enrollhub365/architecture-illustration.jpg
 ---
 
-## Project Development and Maturity
+## Project status
 
-The project is still in development and its features are about 90% complete. 
-The expected completion timeline for the remaining features is within the next few months and ready for Pilot and testing in the second quarter of 2027. 
-The current focus is on finalizing the remaining features, adding the SQL integration for data management of the operational data, addressing any outstanding issues, and preparing for a comprehensive pilot phase to validate the solution in real-world scenarios.
+EnrollHub365 is still in development. The project's stated estimate is that features are about 90% complete; this is not an independently verified measure of readiness. Current work is described as completing remaining features, adding SQL integration for operational data, resolving outstanding issues and preparing for a pilot.
 
-## Development Roadmap
+The project has estimated pilot testing in Q2 2027. Timing and scope remain plans, not commitments; confirm the current status with the project team before making decisions.
 
-The development roadmap outlines the key milestones and planned features for EnrollHub365 and Deploy365:
-- **2026:** Initial framework, workflow designer, scheduler development and features implementation.
-- **Q1/Q2 2027:** Completing remaining features,finding organizations who want to participate for the pilot phase and initiate pilot testing.
-- **Q2/Q3 2027:** Gather feedback from pilot testing, address any issues, and refine the solution to GA readiness.
+## Development roadmap
 
-if you are interested in participating in the pilot phase, please reach out to the project team to express your interest using the contact forms and discuss potential collaboration opportunities.
+The stated roadmap for EnrollHub365 and Deploy365 identifies these milestones:
 
+- **2026:** Initial framework, workflow designer, scheduler development and feature implementation.
+- **Q1/Q2 2027:** Complete remaining features, find pilot participants and initiate pilot testing.
+- **Q2/Q3 2027:** Gather pilot feedback, address issues and refine the solution toward general-availability readiness.
+
+These are intended milestones, not confirmation that work is complete or that general availability will occur on a particular date.
+
+## Evaluate the project
+
+CTOs and functional ICT consultants can use the [architecture]({{ '/architecture/' | relative_url }}) and [workflow guide]({{ '/how-it-works/' | relative_url }}) to assess the proposed process and technical dependencies. Confirm available features against the deployed version and tenant configuration. Review permissions, licensing, security and operations before production; a completed workflow alone does not establish workplace readiness in the target service.
+
+For a pilot, define the scenario and owners, test failure as well as success paths, and verify results in Microsoft services. The [project page]({{ '/Project/' | relative_url }}) provides further pilot considerations.
 
 ## API reference
 
