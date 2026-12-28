@@ -88,7 +88,7 @@ Steps can include scheduling, licence checks and notifications. A completed work
 <div class="eh-card" markdown="1">
 <i class="fas fa-building" aria-hidden="true"></i>
 
-**Platform teams** can use Deploy365 to schedule configured steps, send notifications and coordinate Microsoft service actions.
+**Solution providers** can burn down repeating daily tasks and automate the coordination of support service actions for their clients.
 </div>
 
 </div>
