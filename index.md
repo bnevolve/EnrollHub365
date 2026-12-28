@@ -1,7 +1,7 @@
 ---
 layout: page
 hide_title: true
-description: Project development and technical evaluation for Windows 365 and Azure Virtual Desktop enrollment workflows.
+description: Governed self-service enrollment workflows for Windows 365 Cloud PCs and Azure Virtual Desktop, coordinated through Azure and Microsoft 365.
 permalink: /
 toc: false
 comments: false
@@ -13,15 +13,13 @@ comments: false
 
 <div class="eh-hero-copy" markdown="1">
 
-**Project development and technical evaluation**
+**Governed cloud workplace enrollment**
 
 # <span class="eh-hero-title-nowrap">Developing governed enrollment</span> for Windows 365 and Azure Virtual Desktop
 
-EnrollHub365 is a project in development.
+EnrollHub365 coordinates governed self-service requests and access workflows for Windows 365 Cloud PCs and Azure Virtual Desktop, using Azure and Microsoft 365. Business teams can submit and track requests while functional ICT teams configure reusable request cards, approvals and workflows under ICT's administrative controls.
 
-EnrollHub365 brings Windows 365 Cloud PC and Azure Virtual Desktop enrollment into a governed self-service process, built on Azure and Microsoft 365. Business teams can request access while ICT retains control of the rules. ICT can deliver solutions without needed coding expertise or deep technical knowledge of creating individual workspaces for the business teams.
-
-[Review project development]({{ '/developers/' | relative_url }}){: .eh-button } [Explore the architecture]({{ '/architecture/' | relative_url }}){: .eh-text-link }
+[Explore the project]({{ '/Project/' | relative_url }}){: .eh-button } [Explore the architecture]({{ '/architecture/' | relative_url }}){: .eh-text-link }
 
 </div>
 <div class="eh-hero-visual" aria-hidden="true">
@@ -39,14 +37,12 @@ EnrollHub365 brings Windows 365 Cloud PC and Azure Virtual Desktop enrollment in
 
 <section markdown="1">
 
-## The problem being explored
+## A governed bridge between business and ICT
 
-Requests for cloud workplaces can involve business teams, ICT and several Microsoft services. The project explores how to coordinate requests and workflows while keeping administrative configuration with ICT.
+Cloud workplace requests can span business teams, ICT and several Microsoft services. EnrollHub365 brings the request and workflow into one governed process: business teams submit and track requests, functional ICT configures the process, and Deploy365 runs configured steps across Microsoft services. It complements, rather than replaces, the underlying workspace platforms.
 
-EnrollHub365 sits between business requestors and the Microsoft services used to deliver Windows 365 and Azure Virtual Desktop workspaces. Business teams submit and track governed requests; ICT configures the rules and workflows; Deploy365 coordinates configured actions across Microsoft services. It complements, rather than replaces, the underlying Microsoft workspace platforms and services.
-
-<div class="eh-bridge" aria-label="Business requests pass through EnrollHub365 to Microsoft services, with rules configured by ICT">
-<span>Business</span><span aria-hidden="true">→</span><span>EnrollHub365</span><span aria-hidden="true">→</span><span>Microsoft services</span>
+<div class="eh-bridge" aria-label="Business requests are coordinated by EnrollHub365 under ICT governance">
+<span>Business</span><span aria-hidden="true">→</span><span>EnrollHub365</span><span aria-hidden="true">→</span><span>ICT governance</span>
 </div>
 
 </section>
@@ -67,37 +63,37 @@ Steps can include scheduling, licence checks and notifications. A completed work
 
 <section markdown="1">
 
-## Questions for evaluation
+## Value for the teams who deliver cloud workplaces
 
 <div class="eh-cards" markdown="1">
 
 <div class="eh-card" markdown="1">
 <i class="fas fa-user-group" aria-hidden="true"></i>
 
-**Process:** Which requests, approvals and ownership responsibilities should a workflow cover?
+**Business teams** can submit, schedule and track workplace requests through a governed process.
 </div>
 
 <div class="eh-card" markdown="1">
 <i class="fas fa-sliders" aria-hidden="true"></i>
 
-**Configuration:** Which group settings, workflows and integrations are available in the deployed version?
+**Functional ICT** can configure request cards, enroll groups, approvals and reusable workflows, then monitor requests.
 </div>
 
 <div class="eh-card" markdown="1">
 <i class="fas fa-shield-halved" aria-hidden="true"></i>
 
-**Governance:** Do configured permissions, approvals and records meet your organisation's requirements?
+**CTOs and ICT leaders** retain control of the rules and gain visibility through configured controls and activity records.
 </div>
 
 <div class="eh-card" markdown="1">
 <i class="fas fa-building" aria-hidden="true"></i>
 
-**Operations:** How will failures, licensing and actual workplace readiness be checked?
+**Platform teams** can use Deploy365 to schedule configured steps, send notifications and coordinate Microsoft service actions.
 </div>
 
 </div>
 
-Capabilities and outcomes depend on the deployed version and configuration. Measure potential savings in a pilot.
+EnrollHub365 is in development. Available capabilities depend on the deployed version and configuration; verify licensing, security and actual workplace readiness in the target Microsoft services.
 
 </section>
 
@@ -105,9 +101,9 @@ Capabilities and outcomes depend on the deployed version and configuration. Meas
 
 <div class="eh-trust-copy" markdown="1">
 
-## Review the technical design
+## Designed around your Microsoft environment
 
-The portals and Azure Functions engine work with Microsoft Entra ID, Microsoft Graph and Azure services. Role-based access, approvals, Key Vault and audit records support governance. Your organisation must perform its own security and operational review before production.
+The portals and Azure Functions engine use Microsoft Entra ID, Microsoft Graph and Azure services. Role-based access, approvals, Key Vault and activity records support governance. Review the deployed configuration and your organisation's security and operational requirements before production.
 
 [Explore architecture and safeguards]({{ '/architecture/' | relative_url }})
 
@@ -118,11 +114,11 @@ The portals and Azure Functions engine work with Microsoft Entra ID, Microsoft G
 
 <section class="eh-next" markdown="1">
 
-## Plan an evaluation
+## Explore how it works
 
-Review the project status and architecture, then define a low-risk scenario and named owners. Test success and failure paths, licences and actual workplace readiness in Microsoft services.
+See how requestors, functional ICT and the workflow engine fit together. EnrollHub365 is still in development, so confirm the current project status and available capabilities before planning adoption.
 
-[Project development]({{ '/developers/' | relative_url }}) · [How it works]({{ '/how-it-works/' | relative_url }}) · [Downloads]({{ '/downloads/' | relative_url }})
+[The project]({{ '/Project/' | relative_url }}) · [How it works]({{ '/how-it-works/' | relative_url }}) · [Downloads]({{ '/downloads/' | relative_url }})
 
 </section>
 

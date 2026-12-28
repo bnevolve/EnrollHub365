@@ -2,7 +2,7 @@
 title: The Project
 description: Requestors, Admininisrator, Scheduling, workflows and pilot guidance.
 icon: fas fa-layer-group
-order: 2
+order: 1.1  
 permalink: /Project/
 hero_image: /assets/img/enrollhub365/cloud-network.jpg
 ---
