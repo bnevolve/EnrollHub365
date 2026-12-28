@@ -17,7 +17,7 @@ comments: false
 
 # <span class="eh-hero-title-nowrap">Developing governed enrollment</span> for Windows 365 and Azure Virtual Desktop
 
-EnrollHub365 coordinates governed self-service requests and access workflows for Windows 365 Cloud PCs and Azure Virtual Desktop, using Azure and Microsoft 365. Business teams can submit and track requests while functional ICT teams configure reusable request cards, approvals and workflows under ICT's administrative controls.
+EnrollHub365 coordinates governed Business self-service requests and access workflows for Windows 365 Cloud PCs and Azure Virtual Desktop, using Azure and Microsoft 365. Business teams can submit and track requests while functional ICT teams configure reusable request cards, approvals and workflows under ICT's administrative controls.
 
 [Explore the project]({{ '/Project/' | relative_url }}){: .eh-button } [Explore the architecture]({{ '/architecture/' | relative_url }}){: .eh-text-link }
 
