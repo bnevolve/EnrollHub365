@@ -54,9 +54,9 @@ A workflow can be maintained for a particular cloud desktop environment need and
 ### 2. Job Profiles
 {: #job-profiles-heading }
 
-Job profiles are assigned to request cards and describe the cloud environment a person needs. A profile can specify a Cloud PC size, Windows 365 or Azure Virtual Desktop, and additional licences. It provides a role or use-case description that a workflow can use during provisioning.
+Job profiles are assigned to request cards and describe the cloud environment and the needed access to resources a person needs. A profile can specify a Cloud PC size, Windows 365 or Azure Virtual Desktop, add additional licences and assign access to required resources. It provides a role or use-case description that a workflow can use during provisioning.
 
-When configured, the selected job profile can cause a workflow to make different provisioning adjustments. For example, a contractor profile can add temporary licences and identify licences that may need to be retracted if the contractor's cloud environment is revoked.
+When configured, the selected job profile can cause a workflow to make different provisioning adjustments. For example, a contractor profile can add temporary licences and assign access to required resources like SharePoint sites or Teams channels, that may need to be retracted if the contractor's cloud environment is revoked.
 
 **Practical example:** One team uses a standard employee profile with full-time licences. A separate contractor profile selects a smaller workplace size and temporary licences. The workflow uses the selection to apply the appropriate setup.
 

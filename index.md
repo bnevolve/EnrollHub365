@@ -39,8 +39,8 @@ EnrollHub365 coordinates governed Business self-service requests and access work
 
 ## A governed bridge between business and ICT
 
-Cloud workplace requests can span business teams, ICT and several Microsoft services. EnrollHub365 brings the request and workflow into one governed process: business teams submit and track requests, functional ICT configures the process, and EnrillHub365 runs configured steps across Microsoft services. It complements, rather than replaces, the underlying workspace platforms.  
-EnrollHub365 supports a full Life Cycle Management and Access Provisioning around Internal an External user in the Microsoft's Entra as part of the business On- and Off-boarding processes.
+Cloud workplace requests can span business teams, ICT and several Microsoft services. EnrollHub365 brings the request and workflow into one governed process: business teams submit and track requests, functional ICT configures the process, and EnrollHub365 runs configured steps across Microsoft services. It complements, rather than replaces, the underlying workspace platforms.  
+EnrollHub365 supports full Life Cycle Management and Access Provisioning for both Internal an External users in the Microsoft's Entra as part of the business On- and Off-boarding processes.
 
 <div class="eh-bridge" aria-label="Business requests are coordinated by EnrollHub365 under ICT governance">
 <span>Business</span><span aria-hidden="true">→</span><span>EnrollHub365</span><span aria-hidden="true">→</span><span>ICT governance</span>
