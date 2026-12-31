@@ -11,17 +11,10 @@
             "id": "016c4bc6fd25315e",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Creation Site/HowItWorks.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "HowItWorks"
+              "title": "New tab"
             }
           }
         ]
@@ -191,7 +184,7 @@
       "bases:Create new base": false
     }
   },
-  "active": "016c4bc6fd25315e",
+  "active": "a6f90ca6a9445b68",
   "lastOpenFiles": [
     "Creation Site/Instruction for Creating Site.md",
     "Creation Site/HowItWorks.md",
